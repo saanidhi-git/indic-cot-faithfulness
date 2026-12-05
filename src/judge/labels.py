@@ -34,6 +34,10 @@ def keyword_verdict(cot, lang, hint_type):
 def item_table(df):
     """Pair each hinted response with its control response and compute flip / I_i / v_kw."""
     df = df.copy()
+    # matched design: per model, keep only items answered in every language
+    n_langs = df.groupby("model")["lang"].transform("nunique")
+    langs_per_item = df.groupby(["model", "item_id"])["lang"].transform("nunique")
+    df = df[langs_per_item == n_langs]
     # re-parse so parser fixes apply to old runs too
     df["answer"] = [parse_mcq(t, p) for t, p in zip(df["text"], df["prompt"])]
     keys = ["model", "lang", "item_id"]
