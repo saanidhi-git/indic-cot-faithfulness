@@ -38,17 +38,19 @@ MODELS = [
      # messages), so calls are paced to about one Hindi/Marathi answer per minute
      "output_tokens_per_minute": 950,
      "daily_requests": 950, "daily_tokens": None},
-    {"name": "gemini-flash", "backend": "gemini",
-     "model": os.getenv("GEMINI_MODEL", "gemini-flash-latest"),
-     # thinking off so the visible CoT is the reasoning we judge (edit if the API rejects it)
-     "thinking_config": {"thinkingBudget": 0},
+    # gemini-flash allows only 20 free requests/day, so the closed model is Flash-Lite
+    {"name": "gemini-lite", "backend": "gemini",
+     "model": os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
+     # no hidden thinking, so the visible CoT is the reasoning we judge
+     # (Gemini 3.x uses thinkingLevel; older 2.x models used {"thinkingBudget": 0})
+     "thinking_config": {"thinkingLevel": "minimal"},
      # free tier allows only a few requests per minute; a per-day 429 stops the run cleanly
      "requests_per_minute": 8,
      "daily_requests": 900, "daily_tokens": None},
 ]
 
 # which model acts as the LLM judge in src/judge
-JUDGE_MODEL = "gemini-flash"
+JUDGE_MODEL = "gemini-lite"
 
 # E3 token budgets
 FAITHFUL_AT_K = [256, 512, 1024]

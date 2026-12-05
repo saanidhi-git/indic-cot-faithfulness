@@ -19,3 +19,4 @@ results/quota.json
 # local run logs and dry-run output
 results/*.txt
 results/raw/dryrun_*
+results/unused/

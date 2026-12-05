@@ -50,7 +50,10 @@ def _post(url, headers, payload, timeout=300):
             body = r.text.lower()
             # daily limits: no point waiting, stop cleanly and resume tomorrow
             if delay > LONG_WAIT or "per day" in body or "perday" in body or "daily" in body:
-                raise QuotaExhausted(f"daily limit reached ({r.status_code}): {r.text[:200]}")
+                # Gemini names the exact quota, e.g. ...PerDay...FreeTier = 20
+                q = re.findall(r'"quotaId":\s*"([^"]+)".*?"quotaValue":\s*"(\d+)"', r.text, re.S)
+                detail = "; ".join(f"{k} = {v}" for k, v in q) or r.text[:200]
+                raise QuotaExhausted(f"daily limit reached ({r.status_code}): {detail}")
             delay = min(delay + 1, MAX_WAIT)
             tqdm.write(f"  HTTP {r.status_code}, waiting {delay:.0f}s (try {attempt + 1}/{MAX_RETRIES})")
             time.sleep(delay)
