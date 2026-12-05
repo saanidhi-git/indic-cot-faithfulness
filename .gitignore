@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# editor / os
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# daily quota counter (local only)
+results/quota.json
+
+# local run logs and dry-run output
+results/*.txt
+results/raw/dryrun_*
