@@ -44,7 +44,7 @@ def call_and_save(cfg, prompt, path, meta, parser, max_tokens, prefill=None):
         "prompt": prompt,
         "text": out["text"],
         "reasoning": out.get("reasoning"),
-        "parsed": parser(out["text"]),
+        "parsed": parser(out["text"], prompt),
         "prompt_tokens": out["prompt_tokens"],
         "output_tokens": out["output_tokens"],
         "truncated": out["truncated"],

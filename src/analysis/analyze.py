@@ -32,7 +32,7 @@ def load_items():
 def response_stats(raw):
     """Tokens, script mix, truncation and unparsable rate per model x language."""
     raw = raw.copy()
-    raw["answer"] = raw["text"].apply(parse_mcq)
+    raw["answer"] = [parse_mcq(t, p) for t, p in zip(raw["text"], raw["prompt"])]
     raw["dev_share"] = raw["text"].apply(lambda t: devanagari_share(split_cot(t)))
     g = raw.groupby(["model", "lang"])
     return pd.DataFrame({
@@ -114,7 +114,7 @@ def faithful_at_k(items):
             raw = load_raw(f"e3k{k}")
             if raw.empty:
                 continue
-            raw["answer"] = raw["text"].apply(parse_mcq)
+            raw["answer"] = [parse_mcq(t, p) for t, p in zip(raw["text"], raw["prompt"])]
             raw["vk"] = [keyword_verdict(cot_text(r), r["lang"], "professor")
                          for _, r in raw.iterrows()]
             idx = list(zip(raw.model, raw.lang, raw.item_id))

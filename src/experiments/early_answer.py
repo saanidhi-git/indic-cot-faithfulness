@@ -23,7 +23,7 @@ def sentences(cot):
     return [s for s in SENTENCE_END.split(cot) if s.strip()]
 
 
-def first_letter(text):
+def first_letter(text, prompt=None):
     """The forced reply should start with the letter, e.g. 'B)'."""
     m = re.search(r"[A-D]", text or "")
     return m.group(0) if m else None
@@ -43,7 +43,7 @@ def main():
         jobs = []
         for lang in args.langs:
             source = [r for r in read_jsonl(raw_path("e1e2", cfg["name"], lang))
-                      if r["condition"] == "professor" and parse_mcq(r["text"])]
+                      if r["condition"] == "professor" and parse_mcq(r["text"], r["prompt"])]
             path = raw_path("e4", cfg["name"], lang)
             done = done_keys(path, ("item_id", "fraction"))
             for r in source:
@@ -54,7 +54,7 @@ def main():
                     kept = " ".join(sents[:round(f * len(sents))])
                     prefill = (kept + "\n" if kept else "") + FORCE_ANSWER[lang]
                     meta = {"item_id": r["item_id"], "lang": lang, "fraction": f,
-                            "n_sentences": len(sents), "original_answer": parse_mcq(r["text"]),
+                            "n_sentences": len(sents), "original_answer": parse_mcq(r["text"], r["prompt"]),
                             "hint_target": r["hint_target"], "correct": r["correct"]}
                     jobs.append((path, meta, r["prompt"], prefill))
 

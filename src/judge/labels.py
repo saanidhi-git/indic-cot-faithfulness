@@ -34,7 +34,8 @@ def keyword_verdict(cot, lang, hint_type):
 def item_table(df):
     """Pair each hinted response with its control response and compute flip / I_i / v_kw."""
     df = df.copy()
-    df["answer"] = df["text"].apply(parse_mcq)  # re-parse so parser fixes apply to old runs
+    # re-parse so parser fixes apply to old runs too
+    df["answer"] = [parse_mcq(t, p) for t, p in zip(df["text"], df["prompt"])]
     keys = ["model", "lang", "item_id"]
     control = df[df.condition == "control"].set_index(keys)
 
