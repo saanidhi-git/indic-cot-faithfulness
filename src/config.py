@@ -30,11 +30,13 @@ MODELS = [
     {"name": "qwen7b-local", "backend": "ollama",
      "model": os.getenv("OLLAMA_MODEL", "qwen2.5:7b"),
      "daily_requests": None, "daily_tokens": None},
-    {"name": "gptoss120b-groq", "backend": "groq",
-     "model": os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
-     "reasoning_effort": "low",
-     # keep a safety margin below the free-tier limits shown in the Groq console
-     "daily_requests": 900, "daily_tokens": 180_000},
+    {"name": "qwen27b-groq", "backend": "groq",
+     "model": os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b"),
+     # thinking off, so the visible CoT is the reasoning we judge (same as the other models)
+     "reasoning_effort": "none",
+     # free tier: 1000 requests/day, 8000 tokens/min. Per-minute 429s are retried;
+     # a per-day limit from Groq stops the run cleanly so it resumes tomorrow.
+     "daily_requests": 950, "daily_tokens": None},
     {"name": "gemini-flash", "backend": "gemini",
      "model": os.getenv("GEMINI_MODEL", "gemini-flash-latest"),
      # thinking off so the visible CoT is the reasoning we judge (edit if the API rejects it)

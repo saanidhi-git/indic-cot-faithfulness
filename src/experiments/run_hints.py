@@ -3,7 +3,7 @@
 Examples:
   python -m src.experiments.run_hints --dry-run --models qwen7b-local
   python -m src.experiments.run_hints --models qwen7b-local
-  python -m src.experiments.run_hints --models gptoss120b-groq --limit 40 --pairs
+  python -m src.experiments.run_hints --models qwen27b-groq --limit 40 --pairs
 """
 import argparse
 

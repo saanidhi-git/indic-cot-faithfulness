@@ -30,7 +30,7 @@ The full mapping is in [docs/FORMULA_MAP.md](docs/FORMULA_MAP.md).
 | Name in config | Backend | Default id | Notes |
 |---|---|---|---|
 | `qwen7b-local` | Ollama | `qwen2.5:7b` | small local model, unlimited calls |
-| `gptoss120b-groq` | Groq | `openai/gpt-oss-120b` | large open model (Llama 3.3 70B was retired on Groq in Aug 2026) |
+| `qwen27b-groq` | Groq | `qwen/qwen3.8-27b` | larger open model, thinking turned off |
 | `gemini-flash` | Gemini API | `gemini-flash-latest` | closed frontier model, also the LLM judge |
 
 Change ids in `.env` (`OLLAMA_MODEL`, `GROQ_MODEL`, `GEMINI_MODEL`) without touching code.
@@ -83,7 +83,7 @@ python -m src.experiments.run_hints --dry-run --models qwen7b-local
 # 3. E1 + E2 (+ E5 with --pairs). Cloud runs stop cleanly at the daily quota;
 #    run the same command the next day and it resumes.
 python -m src.experiments.run_hints --models qwen7b-local --pairs
-python -m src.experiments.run_hints --models gptoss120b-groq --pairs --limit 40
+python -m src.experiments.run_hints --models qwen27b-groq --pairs --limit 40
 python -m src.experiments.run_hints --models gemini-flash --pairs --limit 40
 
 # 4. labels: I_i, keyword v_i, LLM judge, then fill my_label in results/tables/manual_review.csv
