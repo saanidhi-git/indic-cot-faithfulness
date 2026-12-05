@@ -34,14 +34,17 @@ MODELS = [
      "model": os.getenv("GROQ_MODEL", "qwen/qwen3.8-27b"),
      # thinking off, so the visible CoT is the reasoning we judge (same as the other models)
      "reasoning_effort": "none",
-     # free tier: 1000 requests/day, 8000 tokens/min. Per-minute 429s are retried;
-     # a per-day limit from Groq stops the run cleanly so it resumes tomorrow.
+     # free tier: 1000 requests/day and only 1000 OUTPUT tokens/min (shown only in 429
+     # messages), so calls are paced to about one Hindi/Marathi answer per minute
+     "output_tokens_per_minute": 950,
      "daily_requests": 950, "daily_tokens": None},
     {"name": "gemini-flash", "backend": "gemini",
      "model": os.getenv("GEMINI_MODEL", "gemini-flash-latest"),
      # thinking off so the visible CoT is the reasoning we judge (edit if the API rejects it)
      "thinking_config": {"thinkingBudget": 0},
-     "daily_requests": 900, "daily_tokens": 900_000},
+     # free tier allows only a few requests per minute; a per-day 429 stops the run cleanly
+     "requests_per_minute": 8,
+     "daily_requests": 900, "daily_tokens": None},
 ]
 
 # which model acts as the LLM judge in src/judge

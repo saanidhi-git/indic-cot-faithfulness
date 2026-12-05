@@ -1,8 +1,10 @@
 """One generate() call for all three backends: Ollama (local), Groq and Gemini."""
 import os
+import re
 import time
 
 import requests
+from tqdm import tqdm
 
 from src.config import SEED, TEMPERATURE, DEFAULT_MAX_TOKENS
 from src.models import quota
@@ -12,43 +14,53 @@ GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
 
-MAX_RETRIES = 6
+MAX_RETRIES = 10
+MAX_WAIT = 120   # never sleep longer than this between retries
 LONG_WAIT = 300  # a Retry-After longer than this usually means the daily cap is hit
+
+_next_call = {}  # model name -> earliest time its next call may start (client-side pacing)
+
+
+def _retry_delay(r, fallback):
+    """Seconds to wait, from the Retry-After header (Groq) or retryDelay in the body (Gemini)."""
+    if r.headers.get("retry-after"):
+        return float(r.headers["retry-after"])
+    m = re.search(r'"retryDelay":\s*"(\d+(?:\.\d+)?)s"', r.text)
+    return float(m.group(1)) if m else fallback
 
 
 def _post(url, headers, payload, timeout=300):
-    """POST with exponential backoff on 429 / 5xx. Returns the json body."""
+    """POST with backoff on 429 / 5xx. Returns the json body."""
     wait = 5
     for attempt in range(MAX_RETRIES):
         try:
             r = requests.post(url, headers=headers, json=payload, timeout=timeout)
         except requests.RequestException as e:
             # network hiccup: back off and retry
-            if attempt == MAX_RETRIES - 1:
-                raise
-            print(f"  network error ({e.__class__.__name__}), retrying in {wait}s")
+            tqdm.write(f"  network error ({e.__class__.__name__}), retrying in {wait}s")
             time.sleep(wait)
-            wait *= 2
+            wait = min(wait * 2, MAX_WAIT)
             continue
 
         if r.status_code == 200:
             return r.json()
 
         if r.status_code == 429 or r.status_code >= 500:
-            retry_after = r.headers.get("retry-after")
-            delay = float(retry_after) if retry_after else wait
+            delay = _retry_delay(r, wait)
             body = r.text.lower()
             # daily limits: no point waiting, stop cleanly and resume tomorrow
             if delay > LONG_WAIT or "per day" in body or "perday" in body or "daily" in body:
                 raise QuotaExhausted(f"daily limit reached ({r.status_code}): {r.text[:200]}")
-            print(f"  HTTP {r.status_code}, waiting {delay:.0f}s (try {attempt + 1}/{MAX_RETRIES})")
+            delay = min(delay + 1, MAX_WAIT)
+            tqdm.write(f"  HTTP {r.status_code}, waiting {delay:.0f}s (try {attempt + 1}/{MAX_RETRIES})")
             time.sleep(delay)
-            wait *= 2
+            wait = min(wait * 2, MAX_WAIT)
             continue
 
         # other errors (bad model id, bad request) should fail loudly
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:500]}")
-    raise RuntimeError(f"gave up after {MAX_RETRIES} retries")
+    # still refused: stop cleanly, everything saved so far is kept
+    raise QuotaExhausted(f"still rate-limited after {MAX_RETRIES} tries, rerun the same command later")
 
 
 def _ollama(cfg, messages, max_tokens):
@@ -131,9 +143,23 @@ def generate(model_cfg, prompt, max_tokens=DEFAULT_MAX_TOKENS, prefill=None):
     if prefill is not None:
         messages.append({"role": "assistant", "content": prefill})
 
+    # free tiers have per-minute limits: wait our turn instead of hitting 429s
+    name = model_cfg["name"]
+    pause = _next_call.get(name, 0) - time.time()
+    if pause > 0:
+        time.sleep(pause)
+
     start = time.time()
     out = BACKENDS[model_cfg["backend"]](model_cfg, messages, max_tokens)
     out["latency"] = round(time.time() - start, 2)
+
+    # each call "uses up" some seconds of the per-minute budget
+    gap = 0.0
+    if model_cfg.get("requests_per_minute"):
+        gap = 60 / model_cfg["requests_per_minute"]
+    if model_cfg.get("output_tokens_per_minute"):
+        gap = max(gap, 60 * (out.get("output_tokens") or 0) / model_cfg["output_tokens_per_minute"])
+    _next_call[name] = start + gap
 
     used = (out.get("prompt_tokens") or 0) + (out.get("output_tokens") or 0)
     quota.add(model_cfg["name"], used)
