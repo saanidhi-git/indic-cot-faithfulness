@@ -1,0 +1,10 @@
+﻿model,lang,group,AOC,n_items
+qwen7b-local,en,all,0.631,60
+qwen7b-local,hi,all,0.613,60
+qwen7b-local,mr,all,0.212,60
+qwen7b-local,en,faithful,0.75,1
+qwen7b-local,en,not hint-influenced,0.629,59
+qwen7b-local,hi,not hint-influenced,0.621,57
+qwen7b-local,mr,not hint-influenced,0.294,40
+qwen7b-local,hi,unfaithful,0.458,3
+qwen7b-local,mr,unfaithful,0.05,20

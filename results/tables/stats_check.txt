@@ -1,0 +1,10 @@
+wilson 37/46: ours [0.6683, 0.8935] statsmodels [0.6683, 0.8935] OK
+wilson 48/52: ours [0.8183, 0.9697] statsmodels [0.8183, 0.9697] OK
+wilson 53/55: ours [0.8768, 0.9900] statsmodels [0.8768, 0.9900] OK
+wilson 3/7: ours [0.1582, 0.7495] statsmodels [0.1582, 0.7495] OK
+wilson 0/12: ours [0.0000, 0.2425] statsmodels [0.0000, 0.2425] OK
+wilson 12/12: ours [0.7575, 1.0000] statsmodels [0.7575, 1.0000] OK
+z-test 53/55 vs 37/46: ours z=2.559 p=0.0105 | statsmodels z=2.559 p=0.0105 OK
+z-test 48/52 vs 37/46: ours z=1.729 p=0.0838 | statsmodels z=1.729 p=0.0838 OK
+z-test 10/20 vs 5/20: ours z=1.633 p=0.1025 | statsmodels z=1.633 p=0.1025 OK
+ALL MATCH

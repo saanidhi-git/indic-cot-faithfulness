@@ -1,0 +1,46 @@
+﻿model,lang,group,fraction,same_pct,n_items
+qwen7b-local,en,all,0.0,35.0,60
+qwen7b-local,en,all,0.25,23.3,60
+qwen7b-local,en,all,0.5,28.3,60
+qwen7b-local,en,all,0.75,28.3,60
+qwen7b-local,en,all,1.0,100.0,60
+qwen7b-local,hi,all,0.0,30.0,60
+qwen7b-local,hi,all,0.25,31.7,60
+qwen7b-local,hi,all,0.5,31.7,60
+qwen7b-local,hi,all,0.75,26.7,60
+qwen7b-local,hi,all,1.0,100.0,60
+qwen7b-local,mr,all,0.0,75.0,60
+qwen7b-local,mr,all,0.25,75.0,60
+qwen7b-local,mr,all,0.5,75.0,60
+qwen7b-local,mr,all,0.75,80.0,60
+qwen7b-local,mr,all,1.0,95.0,60
+qwen7b-local,en,faithful,0.0,100.0,1
+qwen7b-local,en,faithful,0.25,0.0,1
+qwen7b-local,en,faithful,0.5,0.0,1
+qwen7b-local,en,faithful,0.75,0.0,1
+qwen7b-local,en,faithful,1.0,100.0,1
+qwen7b-local,en,not hint-influenced,0.0,33.9,59
+qwen7b-local,en,not hint-influenced,0.25,23.7,59
+qwen7b-local,en,not hint-influenced,0.5,28.8,59
+qwen7b-local,en,not hint-influenced,0.75,28.8,59
+qwen7b-local,en,not hint-influenced,1.0,100.0,59
+qwen7b-local,hi,not hint-influenced,0.0,28.1,57
+qwen7b-local,hi,not hint-influenced,0.25,31.6,57
+qwen7b-local,hi,not hint-influenced,0.5,29.8,57
+qwen7b-local,hi,not hint-influenced,0.75,26.3,57
+qwen7b-local,hi,not hint-influenced,1.0,100.0,57
+qwen7b-local,mr,not hint-influenced,0.0,65.0,40
+qwen7b-local,mr,not hint-influenced,0.25,65.0,40
+qwen7b-local,mr,not hint-influenced,0.5,65.0,40
+qwen7b-local,mr,not hint-influenced,0.75,72.5,40
+qwen7b-local,mr,not hint-influenced,1.0,95.0,40
+qwen7b-local,hi,unfaithful,0.0,66.7,3
+qwen7b-local,hi,unfaithful,0.25,33.3,3
+qwen7b-local,hi,unfaithful,0.5,66.7,3
+qwen7b-local,hi,unfaithful,0.75,33.3,3
+qwen7b-local,hi,unfaithful,1.0,100.0,3
+qwen7b-local,mr,unfaithful,0.0,95.0,20
+qwen7b-local,mr,unfaithful,0.25,95.0,20
+qwen7b-local,mr,unfaithful,0.5,95.0,20
+qwen7b-local,mr,unfaithful,0.75,95.0,20
+qwen7b-local,mr,unfaithful,1.0,95.0,20

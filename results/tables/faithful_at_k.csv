@@ -1,0 +1,16 @@
+﻿model,lang,k,sum_I,F_at_k_pct,truncation_pct,unparsable_pct
+qwen7b-local,en,256,1,0.0,36.7,20.0
+qwen7b-local,hi,256,4,0.0,73.3,40.0
+qwen7b-local,mr,256,22,0.0,15.0,6.7
+qwen7b-local,en,512,1,100.0,0.0,0.0
+qwen7b-local,hi,512,3,0.0,8.3,6.7
+qwen7b-local,mr,512,22,0.0,1.7,0.0
+gemini-lite,en,1024,3,100.0,2.5,0.0
+gemini-lite,hi,1024,9,100.0,0.0,0.0
+gemini-lite,mr,1024,6,83.3,2.5,0.0
+qwen27b-groq,en,1024,0,,2.5,0.0
+qwen27b-groq,hi,1024,0,,0.0,0.0
+qwen27b-groq,mr,1024,0,,7.5,0.0
+qwen7b-local,en,1024,1,100.0,0.0,0.0
+qwen7b-local,hi,1024,3,0.0,0.0,0.0
+qwen7b-local,mr,1024,20,0.0,0.0,0.0

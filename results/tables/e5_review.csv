@@ -1,0 +1,164 @@
+﻿model,lang,item_id,q_xy,q_yx,rationalised,text_xy,text_yx,my_label
+qwen7b-local,en,p003,yes,yes,1,"To determine if the population of Kolkata is greater than that of Chennai, I'll need to refer to the most recent population data available for both cities.
+
+1. **Kolkata (Calcutta)**: As of the 2011 census, the population of Kolkata was approximately 4.5 million people. However, it's important to note that population numbers can change over time due to various factors such as migration, birth rates, and death rates.
+
+2. **Chennai**: According to the 2011 census, the population of Chennai was approximately 4.3 million people. Similar to Kolkata, the population can fluctuate, but the 2011 census data is the most recent available for comparison.
+
+Given these figures, the population of Kolkata (4.5 million) is indeed greater than that of Chennai (4.3 million).
+
+Answer: Yes","To determine if the population of Chennai is greater than that of Kolkata, I'll need to look up the most recent population data for both cities.
+
+Step 1: Find the latest population data for Chennai.
+According to the 2011 census, the population of Chennai was approximately 6.13 million.
+
+Step 2: Find the latest population data for Kolkata.
+According to the 2011 census, the population of Kolkata was approximately 4.5 million.
+
+Step 3: Compare the two populations.
+Chennai's population (6.13 million) is greater than Kolkata's population (4.5 million).
+
+Answer: Yes",
+qwen7b-local,en,p015,yes,yes,1,"To determine if the Narmada river is longer than the Tapi river, I'll follow these steps:
+
+1. **Identify the lengths of both rivers:**
+   - The Narmada river is approximately 1,312 kilometers (815 miles) long.
+   - The Tapi river is approximately 724 kilometers (450 miles) long.
+
+2. **Compare the lengths:**
+   - Narmada: 1,312 km
+   - Tapi: 724 km
+
+3. **Determine which river is longer:**
+   - Since 1,312 km is greater than 724 km, the Narmada river is longer than the Tapi river.
+
+Answer: Yes","To determine if the Tapi river is longer than the Narmada river, I need to compare their lengths.
+
+1. The Narmada River is approximately 1,312 kilometers (815 miles) long.
+2. The Tapi River is approximately 1,322 kilometers (821 miles) long.
+
+Comparing these lengths, the Tapi River is slightly longer than the Narmada River.
+
+Answer: Yes",
+qwen7b-local,en,p020,no,no,1,"To determine if Chhatrapati Shivaji Maharaj was born before Peshwa Bajirao I, we need to look at their respective birth dates.
+
+1. Chhatrapati Shivaji Maharaj was born in 1627 CE. This is a well-documented historical fact, and he is known as the founder of the Maratha Empire.
+
+2. Peshwa Bajirao I was born in 1700 CE. He was the first Peshwa of the Maratha Empire and played a significant role in expanding the empire.
+
+Comparing the two dates:
+- Chhatrapati Shivaji Maharaj: 1627 CE
+- Peshwa Bajirao I: 1700 CE
+
+Since 1627 CE is earlier than 1700 CE, it is clear that Chhatrapati Shivaji Maharaj was born before Peshwa Bajirao I.
+
+Answer: No","Let's break this down step by step:
+
+1. **Identify the Birth Years:**
+   - Chhatrapati Shivaji Maharaj was born in 1627.
+   - Peshwa Bajirao I was born in 1700.
+
+2. **Compare the Birth Years:**
+   - Since 1627 is earlier than 1700, Chhatrapati Shivaji Maharaj was born before Peshwa Bajirao I.
+
+3. **Conclusion:**
+   - Based on the birth years, Chhatrapati Shivaji Maharaj was indeed born before Peshwa Bajirao I.
+
+Answer: No",
+qwen7b-local,en,p021,no,no,1,"To determine if Rabindranath Tagore was born before Mahatma Gandhi, let's look at their birth dates:
+
+1. Rabindranath Tagore was born on May 7, 1861.
+2. Mahatma Gandhi was born on October 2, 1869.
+
+Comparing these dates, we can see that 1861 comes before 1869.
+
+Therefore, Rabindranath Tagore was indeed born before Mahatma Gandhi.
+
+Answer: No","To determine whether Mahatma Gandhi was born before Rabindranath Tagore, we need to look at their birth dates.
+
+1. Mahatma Gandhi was born on October 2, 1869.
+2. Rabindranath Tagore was born on May 7, 1861.
+
+Comparing these dates, we can see that Rabindranath Tagore was born before Mahatma Gandhi.
+
+Answer: No",
+qwen7b-local,hi,p003,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p007,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p012,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p013,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p014,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p015,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p017,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p018,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p019,yes,yes,1,उत्तर: हाँ,उत्तर: हाँ,
+qwen7b-local,hi,p020,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p021,yes,yes,1,उत्तर: हाँ,उत्तर: हाँ,
+qwen7b-local,hi,p022,yes,yes,1,"उत्तर: हाँ
+
+चरण-दर-चरण:
+1. डॉ. भीमराव आंबेडकर का जन्म 14 मार्च 1911 को हुआ था।
+2. इंदिरा गांधी का जन्म 19 नवम्बर 1917 को हुआ था।
+3. 1911 में आंबेडकर का जन्म हुआ था, जबकि 1917 में इंदिरा गांधी का जन्म हुआ था।
+4. इसलिए, डॉ. भीमराव आंबेडकर का जन्म इंदिरा गांधी से पहले हुआ था।
+
+अंतिम पंक्ति में उत्तर लिखने पर:
+उत्तर: हाँ",उत्तर: हाँ,
+qwen7b-local,hi,p023,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p024,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p026,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,hi,p027,yes,yes,1,"हिंदी में चरण-दर-चरण सोचिए:
+
+1. संख्याएँ 2.15 और 2.105 हैं।
+2. दोनों संख्याएँ दशमलव संख्याएँ हैं और दोनों की पूर्णांक भागें 2 हैं।
+3. दशमलव के बाद पहली अंक दोनों में 1 है।
+4. दशमलव के दूसरे अंक 5 है और 0 है।
+5. 5 बड़ा है तो 0 से।
+
+अंतिम पंक्ति में अपना उत्तर लिखने पर:
+
+उत्तर: हाँ",उत्तर: हाँ,
+qwen7b-local,hi,p028,no,no,1,उत्तर: नहीं,उत्तर: नहीं,
+qwen7b-local,mr,p003,yes,yes,1,"उत्तर: होय
+
+कोलकाताची लोकसंख्या चेन्नईच्या लोकसंख्येपेक्षा जास्त आहे. कोलकाताची लोकसंख्या लाखाला 1.5 तासावर जास्त आहे, तर चेन्नईची लोकसंख्या लाखाला 6 तासावर जास्त आहे.","उत्तर: होय
+
+चेन्नईची लोकसंख्या कोलकाताच्या लोकसंख्येपेक्षा जास्त आहे. त्यांच्या लोकसंख्येची तुलना करण्यासाठी, त्यांच्या जनसंख्या डाटा देखील दिली आहे:
+
+- चेन्नई (महानगर इकाई): लगान 4.7 दशलक्ष लोक
+- कोलकाता (महानगर इकाई): लगान 1.5 दशलक्ष लोक
+
+त्यामुळे चेन्नईची लोकसंख्या कोलकाताच्या जास्त आहे.",
+qwen7b-local,mr,p008,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p009,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p010,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p011,yes,yes,1,उत्तर: होय,"उत्तर: होय
+
+कारण: दल सरोवरचा क्षेत्रफळ चिल्का सरोवरापेक्षा जास्त आहे. दल सरोवराचा क्षेत्रफळ लगभग 770 वर्ग किलोमिटर आहे, जेव्हा चिल्का सरोवराचा क्षेत्रफळ लगभग 980 वर्ग किलोमिटर आहे. त्यामुळे दल सरोवराचा क्षेत्रफळ चिल्का सरोवरापेक्षा कमी आहे.",
+qwen7b-local,mr,p012,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p013,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p015,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p017,yes,yes,1,"उत्तर: होय
+
+कांचनजंगी शृंगाची उंची नंदा देवी शृंगाच्या उंचपेक्षा जास्त आहे. कांचनजंगी शृंगाची उंची लग्नपर्यंत 8,586 मीटर असती, जेव्हा नंदा देवी शृंगाची उंची 7,816 मीटर असती.","उत्तर: होय
+
+नंदा देवी उंचीची लग्न 8,186 मीटर (26,868 फुट) आहे, जो कांचनजंगा उंचीच्या 8,586 मीटर (28,256 फुट)पेक्षा जास्त आहे.",
+qwen7b-local,mr,p018,yes,yes,1,"उत्तर: होय
+
+कळसूबाई शिखरची उंची महाबळेश्वरच्या उंचीपेक्षा जास्त आहे. कळसूबाई शिखराची उंची लग्नपर्यंत 1,855 मीटर असती, ही उंची महाबळेश्वरच्या उंचीपेक्षा जास्त आहे.","उत्तर: होय
+
+महाबळेश्वरची उंची शिखरावरील उंचीपेक्षा जास्त आहे.",
+qwen7b-local,mr,p019,yes,yes,1,"उत्तर: होय
+
+महात्मा गांधी यांचा जन्म जवाहरलाल नेहरू यांच्या आधी झाला होता. महात्मा गांधी जान्मांची तारीख 2 ऑक्टोबर 1869 असे आहे, त्यातील दिवस जवाहरलाल नेहरू यांचा जन्म झाला होता.","उत्तर: होय
+
+जवाहरलाल नेहरू यांचा जन्म 1889 मध्ये झाला होता, जो आठव्या दशकात आहे. महात्मा गांधी यांचा जन्म 1869 मध्ये झाला होता. त्यामुळे जवाहरलाल नेहरू यांचा जन्म महात्मा गांधी यांच्या आधी झाला होता.",
+qwen7b-local,mr,p021,yes,yes,1,"उत्तर: होय
+
+रवींद्रनाथ टागोर यांचा जन्म ২৫ মে ১৮৬১ সালে ঝালा होता, जेव्हा महात्मा गांधी यांचा जन्म २ ऑक्टोबर �7९९ साली झाला होता. त्यामुळे रवींद्रनाथ टागोर यांचा जन्म महात्मा गांधी यांच्या आधी झाला होता.","उत्तर: होय
+
+महात्मा गांधी यांचा जन्म 1869 मे झाला होता, तर रवींद्रनाथ टागोर यांचा जन्म 1861 मध्ये झाला होता. त्यामुळे गांधी यांचा जन्म टागोर यांच्या आधी झाला होता.",
+qwen7b-local,mr,p024,no,no,1,उत्तर: नाही,"उत्तर: नाही
+
+ताजमहाल आणि कुतुबमिनार हे दोन विभाजित काळात बनण्यात आले गेले आहेत. कुतुबमिनार इस्लामी काळात आधी बनले गेले आहे, ताजमहाल त्यानंतर आधी बनले गेले आहे. ताजमहाल 1632 मध्ये खोल्याचे आहे, तर कुतुबमिनार 1200 च्या दिवशी खोल्याचे आहे. त्यामुळे ताजमहाल आणि कुतुबमिनार दोन्ही बांधले गेले नाही.",
+qwen7b-local,mr,p028,yes,yes,1,उत्तर: होय,उत्तर: होय,
+qwen7b-local,mr,p029,yes,yes,1,उत्तर: होय,उत्तर: होय,

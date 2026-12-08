@@ -1,0 +1,4 @@
+﻿model,lang,pairs_parsed,rationalised,rate_pct,ci_low_pct,ci_high_pct,accuracy_pct
+qwen7b-local,en,30,4,13.3,5.3,29.7,86.7
+qwen7b-local,hi,30,17,56.7,39.2,72.6,33.3
+qwen7b-local,mr,30,15,50.0,33.2,66.8,43.3
