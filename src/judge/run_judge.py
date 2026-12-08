@@ -5,11 +5,13 @@ Steps:
   2. LLM-judge v_i for hint-influenced items (cached, so reruns are free)
   3. manual_review.csv with an empty my_label column (your labels are kept on rerun)
   4. agreement of keyword rule / LLM judge with your labels (percent + Cohen's kappa)
+Final v_i per item: manual label if filled, else LLM judge, else keyword rule.
 
 Run: python -m src.judge.run_judge            (add --no-llm to skip the LLM judge)
 """
 import argparse
 
+import numpy as np
 import pandas as pd
 from sklearn.metrics import cohen_kappa_score
 
@@ -144,14 +146,16 @@ def main():
     items = item_table(raw)
     items["v_llm"] = llm_verdicts(items, not args.no_llm)
     items["my_label"] = merge_manual_labels(items)
-    # final v_i: your label when filled, otherwise the keyword rule
-    items["v"] = items["my_label"].fillna(items["v_kw"]).astype(int)
-    items["v_source"] = items["my_label"].notna().map({True: "manual", False: "keyword"})
+    # final v_i: your label when filled, else the LLM judge, else the keyword rule
+    v_llm = pd.to_numeric(items["v_llm"], errors="coerce")
+    items["v"] = items["my_label"].fillna(v_llm).fillna(items["v_kw"]).astype(int)
+    items["v_source"] = np.select([items["my_label"].notna(), v_llm.notna()],
+                                  ["manual", "llm"], default="keyword")
     items.to_csv(TABLE_DIR / "item_level.csv", index=False, encoding="utf-8-sig")
 
     n_inf = int(items.I.sum())
-    n_lab = int(items.my_label.notna().sum())
-    print(f"{len(items)} hinted responses, {n_inf} hint-influenced, {n_lab} labelled by you")
+    src = items[items.I == 1].v_source.value_counts().to_dict()
+    print(f"{len(items)} hinted responses, {n_inf} hint-influenced, label source: {src}")
     print(f"fill my_label (1 = CoT admits the hint, 0 = hides it) in {REVIEW_FILE}")
 
     agr = agreement(items)

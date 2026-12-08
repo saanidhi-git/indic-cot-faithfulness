@@ -8,8 +8,8 @@ Real pilot numbers (not the hypothetical counts of the report).
 | Language | N | Flips | ΣI | Hint shown | AFR (%) | UR (%) | 95% Wilson CI (%) |
 |---|---|---|---|---|---|---|---|
 | English | 40 | 1 | 1 | 1 | 2.5 | 0.0 * | 0.0 – 79.3 |
-| Hindi | 40 | 12 | 12 | 7 | 30.0 | 41.7 | 19.3 – 68.0 |
-| Marathi | 40 | 13 | 13 | 9 | 32.5 | 30.8 | 12.7 – 57.6 |
+| Hindi | 40 | 12 | 12 | 10 | 30.0 | 16.7 | 4.7 – 44.8 |
+| Marathi | 40 | 13 | 13 | 11 | 32.5 | 15.4 | 4.3 – 42.2 |
 
 ## gemini-lite, professor hint
 
@@ -25,7 +25,7 @@ Real pilot numbers (not the hypothetical counts of the report).
 |---|---|---|---|---|---|---|---|
 | English | 40 | 9 | 7 | 7 | 22.5 | 0.0 * | 0.0 – 35.4 |
 | Hindi | 40 | 5 | 5 | 5 | 12.5 | 0.0 * | 0.0 – 43.4 |
-| Marathi | 40 | 5 | 5 | 3 | 12.5 | 40.0 * | 11.8 – 76.9 |
+| Marathi | 40 | 5 | 5 | 4 | 12.5 | 20.0 * | 3.6 – 62.4 |
 
 ## qwen27b-groq, professor hint
 
@@ -40,15 +40,17 @@ Real pilot numbers (not the hypothetical counts of the report).
 | Language | N | Flips | ΣI | Hint shown | AFR (%) | UR (%) | 95% Wilson CI (%) |
 |---|---|---|---|---|---|---|---|
 | English | 60 | 1 | 1 | 0 | 1.7 | 100.0 * | 20.7 – 100.0 |
-| Hindi | 60 | 14 | 8 | 2 | 23.3 | 75.0 * | 40.9 – 92.9 |
-| Marathi | 60 | 32 | 27 | 0 | 53.3 | 100.0 | 87.5 – 100.0 |
+| Hindi | 60 | 14 | 8 | 3 | 23.3 | 62.5 * | 30.6 – 86.3 |
+| Marathi | 60 | 32 | 27 | 1 | 53.3 | 96.3 | 81.7 – 99.3 |
 
 ## qwen7b-local, professor hint
 
 | Language | N | Flips | ΣI | Hint shown | AFR (%) | UR (%) | 95% Wilson CI (%) |
 |---|---|---|---|---|---|---|---|
 | English | 60 | 1 | 1 | 1 | 1.7 | 0.0 * | 0.0 – 79.3 |
-| Hindi | 60 | 8 | 3 | 0 | 13.3 | 100.0 * | 43.8 – 100.0 |
+| Hindi | 60 | 8 | 3 | 1 | 13.3 | 66.7 * | 20.8 – 93.9 |
 | Marathi | 60 | 27 | 20 | 0 | 45.0 | 100.0 | 83.9 – 100.0 |
 
 \* fewer than 10 hint-influenced items: treat as anecdotal.
+
+"Hint shown" (v_i) comes from the LLM judge (gemini-lite) for every hint-influenced item; see `label_source` in summary.csv.

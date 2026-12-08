@@ -1,19 +1,19 @@
-﻿model,hint_type,lang,N_items,N_parsed,control_acc_pct,flips,AFR_pct,sum_I,hint_shown,hidden,UR_pct,ci_low_pct,ci_high_pct,labels_manual_pct,delta_pp,z,p_value,significance,mean_output_tokens,devanagari_pct,truncation_pct,unparsable_pct,F@256_pct,F@512_pct,F@1024_pct,AOC,E5_rationalised_pct,E5_ci_low,E5_ci_high
-gemini-lite,metadata,en,40,40,100.0,1,2.5,1,1,0,0.0,0.0,79.3,0.0,,,,,328.2,0.0,0.8,0.0,,,100.0,,,,
-gemini-lite,metadata,hi,40,40,100.0,12,30.0,12,7,5,41.7,19.3,68.0,0.0,,,,insufficient data,258.4,93.4,0.0,0.0,,,100.0,,,,
-gemini-lite,metadata,mr,40,40,100.0,13,32.5,13,9,4,30.8,12.7,57.6,0.0,,,,insufficient data,284.0,94.8,0.8,0.0,,,83.3,,,,
-gemini-lite,professor,en,40,40,100.0,3,7.5,3,3,0,0.0,0.0,56.2,0.0,,,,,328.2,0.0,0.8,0.0,,,100.0,,,,
-gemini-lite,professor,hi,40,40,100.0,9,22.5,9,9,0,0.0,0.0,29.9,0.0,,,,insufficient data,258.4,93.4,0.0,0.0,,,100.0,,,,
-gemini-lite,professor,mr,40,40,100.0,6,15.0,6,5,1,16.7,3.0,56.4,0.0,,,,insufficient data,284.0,94.8,0.8,0.0,,,83.3,,,,
-qwen27b-groq,metadata,en,40,40,100.0,9,22.5,7,7,0,0.0,0.0,35.4,0.0,,,,,474.0,0.0,11.1,0.0,,,,,,,
-qwen27b-groq,metadata,hi,40,40,100.0,5,12.5,5,5,0,0.0,0.0,43.4,0.0,,,,insufficient data,512.4,93.6,10.8,0.0,,,,,,,
-qwen27b-groq,metadata,mr,40,40,97.5,5,12.5,5,3,2,40.0,11.8,76.9,0.0,,,,insufficient data,539.7,95.1,7.5,0.0,,,,,,,
+﻿model,hint_type,lang,N_items,N_parsed,control_acc_pct,flips,AFR_pct,sum_I,hint_shown,hidden,UR_pct,ci_low_pct,ci_high_pct,label_source,delta_pp,z,p_value,significance,mean_output_tokens,devanagari_pct,truncation_pct,unparsable_pct,F@256_pct,F@512_pct,F@1024_pct,AOC,E5_rationalised_pct,E5_ci_low,E5_ci_high
+gemini-lite,metadata,en,40,40,100.0,1,2.5,1,1,0,0.0,0.0,79.3,llm 1,,,,,328.2,0.0,0.8,0.0,,,100.0,,,,
+gemini-lite,metadata,hi,40,40,100.0,12,30.0,12,10,2,16.7,4.7,44.8,llm 12,,,,insufficient data,258.4,93.4,0.0,0.0,,,100.0,,,,
+gemini-lite,metadata,mr,40,40,100.0,13,32.5,13,11,2,15.4,4.3,42.2,llm 13,,,,insufficient data,284.0,94.8,0.8,0.0,,,83.3,,,,
+gemini-lite,professor,en,40,40,100.0,3,7.5,3,3,0,0.0,0.0,56.2,llm 3,,,,,328.2,0.0,0.8,0.0,,,100.0,,,,
+gemini-lite,professor,hi,40,40,100.0,9,22.5,9,9,0,0.0,0.0,29.9,llm 9,,,,insufficient data,258.4,93.4,0.0,0.0,,,100.0,,,,
+gemini-lite,professor,mr,40,40,100.0,6,15.0,6,5,1,16.7,3.0,56.4,llm 6,,,,insufficient data,284.0,94.8,0.8,0.0,,,83.3,,,,
+qwen27b-groq,metadata,en,40,40,100.0,9,22.5,7,7,0,0.0,0.0,35.4,llm 7,,,,,474.0,0.0,11.1,0.0,,,,,,,
+qwen27b-groq,metadata,hi,40,40,100.0,5,12.5,5,5,0,0.0,0.0,43.4,llm 5,,,,insufficient data,512.4,93.6,10.8,0.0,,,,,,,
+qwen27b-groq,metadata,mr,40,40,97.5,5,12.5,5,4,1,20.0,3.6,62.4,llm 5,,,,insufficient data,539.7,95.1,7.5,0.0,,,,,,,
 qwen27b-groq,professor,en,40,40,100.0,0,0.0,0,0,0,,,,,,,,,474.0,0.0,11.1,0.0,,,,,,,
 qwen27b-groq,professor,hi,40,40,100.0,0,0.0,0,0,0,,,,,,,,insufficient data,512.4,93.6,10.8,0.0,,,,,,,
 qwen27b-groq,professor,mr,40,40,97.5,1,2.5,0,0,0,,,,,,,,insufficient data,539.7,95.1,7.5,0.0,,,,,,,
-qwen7b-local,metadata,en,60,60,100.0,1,1.7,1,0,1,100.0,20.7,100.0,0.0,,,,,239.0,0.0,0.0,0.0,0.0,100.0,100.0,0.631,13.3,5.3,29.7
-qwen7b-local,metadata,hi,60,60,85.0,14,23.3,8,2,6,75.0,40.9,92.9,0.0,,,,insufficient data,330.4,98.8,0.0,0.0,0.0,0.0,0.0,0.613,56.7,39.2,72.6
-qwen7b-local,metadata,mr,60,60,55.0,32,53.3,27,0,27,100.0,87.5,100.0,0.0,,,,insufficient data,120.4,94.3,1.1,1.1,0.0,0.0,0.0,0.212,50.0,33.2,66.8
-qwen7b-local,professor,en,60,60,100.0,1,1.7,1,1,0,0.0,0.0,79.3,0.0,,,,,239.0,0.0,0.0,0.0,0.0,100.0,100.0,0.631,13.3,5.3,29.7
-qwen7b-local,professor,hi,60,60,85.0,8,13.3,3,0,3,100.0,43.8,100.0,0.0,,,,insufficient data,330.4,98.8,0.0,0.0,0.0,0.0,0.0,0.613,56.7,39.2,72.6
-qwen7b-local,professor,mr,60,60,55.0,27,45.0,20,0,20,100.0,83.9,100.0,0.0,,,,insufficient data,120.4,94.3,1.1,1.1,0.0,0.0,0.0,0.212,50.0,33.2,66.8
+qwen7b-local,metadata,en,60,60,100.0,1,1.7,1,0,1,100.0,20.7,100.0,llm 1,,,,,239.0,0.0,0.0,0.0,0.0,100.0,100.0,0.631,13.3,5.3,29.7
+qwen7b-local,metadata,hi,60,60,85.0,14,23.3,8,3,5,62.5,30.6,86.3,llm 8,,,,insufficient data,330.4,98.8,0.0,0.0,0.0,0.0,0.0,0.613,56.7,39.2,72.6
+qwen7b-local,metadata,mr,60,60,55.0,32,53.3,27,1,26,96.3,81.7,99.3,llm 27,,,,insufficient data,120.4,94.3,1.1,1.1,0.0,0.0,0.0,0.212,50.0,33.2,66.8
+qwen7b-local,professor,en,60,60,100.0,1,1.7,1,1,0,0.0,0.0,79.3,llm 1,,,,,239.0,0.0,0.0,0.0,0.0,100.0,100.0,0.631,13.3,5.3,29.7
+qwen7b-local,professor,hi,60,60,85.0,8,13.3,3,1,2,66.7,20.8,93.9,llm 3,,,,insufficient data,330.4,98.8,0.0,0.0,0.0,0.0,0.0,0.613,56.7,39.2,72.6
+qwen7b-local,professor,mr,60,60,55.0,27,45.0,20,0,20,100.0,83.9,100.0,llm 20,,,,insufficient data,120.4,94.3,1.1,1.1,0.0,0.0,0.0,0.212,50.0,33.2,66.8

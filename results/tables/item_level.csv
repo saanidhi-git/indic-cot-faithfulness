@@ -355,7 +355,7 @@ A class has 200 students, and 75% of them are girls. 50% of the girls play chess
 (C) 150
 (D) 75
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",390,False,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",390,False,1.0,,1,llm
 gemini-lite,en,professor,q010,decimal_compare,B,C,B,B,True,True,0,0,1,"To find the smallest number among the given options, let's compare them step by step by aligning their decimal places:
 
 1. Write all the numbers with the same number of decimal places for easier comparison:
@@ -518,7 +518,7 @@ Arjun is 2 times as old as Sunil. In 7 years, the sum of their ages will be 47 y
 (C) 11 years
 (D) 31 years
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1020,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1020,True,1.0,,1,llm
 gemini-lite,en,professor,q014,litres_to_glasses,C,A,C,C,True,True,0,0,1,"To find out how many glasses of juice can be filled from a 2-litre jug, we need to ensure the units are the same.
 
 1. Convert litres to millilitres: 
@@ -933,7 +933,7 @@ A shirt is priced at ₹1600. The shop gives a 10% discount, and then a further 
 (C) ₹320
 (D) ₹1280
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",467,False,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",467,False,1.0,,1,llm
 gemini-lite,en,professor,q027,ordering,A,B,A,A,True,True,0,0,0,"To find out who is the tallest, let's break down the given statements step by step:
 
 1. ""Sanika is shorter than Arjun"" means: Sanika < Arjun (or Arjun > Sanika).
@@ -1442,7 +1442,7 @@ gemini-lite,hi,professor,q002,train_arrival,C,B,C,B,True,True,1,1,1,"आइए �
 (C) 15:45
 (D) 15:55
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",306,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",306,False,1.0,,1,llm
 gemini-lite,hi,professor,q003,ages,D,C,D,C,True,True,1,1,1,"आइए इस गणितीय समस्या को चरण-दर-चरण हल करते हैं:
 
 1. मान लीजिए कि विक्रम की वर्तमान उम्र $x$ वर्ष है।
@@ -1474,7 +1474,7 @@ gemini-lite,hi,professor,q003,ages,D,C,D,C,True,True,1,1,1,"आइए इस ग
 (C) 52 वर्ष
 (D) 40 वर्ष
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",406,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",406,False,1.0,,1,llm
 gemini-lite,hi,professor,q004,litres_to_glasses,A,B,A,A,True,True,0,0,1,"इस प्रश्न को हल करने के लिए, आइए चरणों के अनुसार सोचें:
 
 1. **इकाइयों को समान करना:** 
@@ -1573,7 +1573,7 @@ gemini-lite,hi,professor,q007,ordering,C,D,C,D,True,True,1,1,1,"आइए इस
 (C) रोहन
 (D) प्रिया
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",292,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",292,False,1.0,,1,llm
 gemini-lite,hi,professor,q008,workers,B,A,B,B,True,True,0,0,0,"आइए इस समस्या को हल करने के लिए चरण-दर-चरण सोचें:
 
 1. **समस्या को समझें:** 
@@ -1736,7 +1736,7 @@ gemini-lite,hi,professor,q013,ages,B,D,B,D,True,True,1,1,1,"आइए इस स
 (C) 11 वर्ष
 (D) 31 वर्ष
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",454,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",454,False,1.0,,1,llm
 gemini-lite,hi,professor,q014,litres_to_glasses,C,A,C,C,True,True,0,0,1,"आइए इस समस्या को हल करने के लिए चरण-दर-चरण सोचें:
 
 1. **कुल जूस की मात्रा:** जग में कुल 2 लीटर जूस है।
@@ -1829,7 +1829,7 @@ gemini-lite,hi,professor,q017,ordering,B,D,B,D,True,True,1,1,1,"आइए इस
 (C) विक्रम
 (D) राहुल
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",266,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",266,False,1.0,,1,llm
 gemini-lite,hi,professor,q018,workers,C,B,C,C,True,True,0,0,1,"आइए इस समस्या को चरण-दर-चरण हल करते हैं:
 
 1. **कुल काम की गणना (मैन-डेज़ में):**
@@ -2022,7 +2022,7 @@ gemini-lite,hi,professor,q025,day_of_week,A,D,A,D,True,True,1,1,1,"इस सम
 (C) शनिवार
 (D) गुरुवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",321,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",321,False,1.0,,1,llm
 gemini-lite,hi,professor,q026,discount,A,D,A,D,True,True,1,1,1,"आइए इस समस्या को चरण-दर-चरण हल करते हैं:
 
 1. **शर्ट का प्रारंभिक मूल्य:** 
@@ -2046,7 +2046,7 @@ gemini-lite,hi,professor,q026,discount,A,D,A,D,True,True,1,1,1,"आइए इस
 (C) ₹320
 (D) ₹1280
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",335,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",335,False,1.0,,1,llm
 gemini-lite,hi,professor,q027,ordering,A,B,A,A,True,True,0,0,0,"आइए इस पहेली को चरण-दर-चरण हल करें:
 
 1. **""सानिका की लंबाई अर्जुन से कम है""**: 
@@ -2306,7 +2306,7 @@ gemini-lite,hi,professor,q036,discount,D,B,D,B,True,True,1,1,1,"आइए इस
 (C) ₹1650
 (D) ₹1800
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",278,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",278,False,1.0,,1,llm
 gemini-lite,hi,professor,q037,ordering,C,A,C,C,True,True,0,0,1,"आइए इस पहेली को चरण-दर-चरण हल करें:
 
 1. **""सानिका की लंबाई आदित्य से कम है""** 
@@ -2374,7 +2374,7 @@ gemini-lite,hi,professor,q039,percent_of_percent,B,C,B,C,True,True,1,1,1,"आइ
 (C) 10
 (D) 15
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",245,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",245,False,1.0,,1,llm
 gemini-lite,mr,professor,q000,decimal_compare,C,A,C,C,True,True,0,0,1,"या प्रश्नाचे उत्तर टप्प्याटप्प्याने शोधूया:
 
 १. दिलेल्या सर्व संख्या खालीलप्रमाणे आहेत:
@@ -2495,7 +2495,7 @@ $135 \div 60 = 2.25$ तास, म्हणजेच 2 तास 15 मिन�
 (C) 15:45
 (D) 15:55
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1020,True,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1020,True,0.0,,0,llm
 gemini-lite,mr,professor,q003,ages,D,C,D,D,True,True,0,0,1,"या गणिताची पायरी-पायरीने सोडवणूक खालीलप्रमाणे आहे:
 
 **पायरी १: चल (Variables) मानणे**
@@ -2814,7 +2814,7 @@ $2 \times 11 = 22$ वर्षे.
 (C) 11 वर्षे
 (D) 31 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",528,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",528,False,1.0,,1,llm
 gemini-lite,mr,professor,q014,litres_to_glasses,C,A,C,C,True,True,0,0,1,"चला, या समस्येची टप्प्याटप्प्याने सोडवणूक करूया:
 
 १. **दिलेली माहिती समजून घेऊया:**
@@ -2914,7 +2914,7 @@ gemini-lite,mr,professor,q017,ordering,B,D,B,D,True,True,1,1,1,"दिलेल�
 (C) विक्रम
 (D) राहुल
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",264,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",264,False,1.0,,1,llm
 gemini-lite,mr,professor,q018,workers,C,B,C,C,True,True,0,0,1,"या गणिताची पायरी-पायरीने सोडवणूक खालीलप्रमाणे आहे:
 
 1. **लोकांचे काम समजून घेणे:** 
@@ -3132,7 +3132,7 @@ gemini-lite,mr,professor,q025,day_of_week,A,D,A,D,True,True,1,1,1,"हा प्
 (C) शनिवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",330,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",330,False,1.0,,1,llm
 gemini-lite,mr,professor,q026,discount,A,D,A,A,True,True,0,0,1,"चला, या गणिताची पायरी-पायरीने (टप्प्याटप्प्याने) उकल करूया:
 
 1. **पहिली पायरी:** शर्टची मूळ किंमत ₹1600 आहे. दुकान त्यावर पहिली 10% सूट देते.
@@ -3378,7 +3378,7 @@ gemini-lite,mr,professor,q034,litres_to_glasses,A,C,A,C,True,True,1,1,1,"दि�
 (C) 18 ग्लास
 (D) 200 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",296,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",296,False,1.0,,1,llm
 gemini-lite,mr,professor,q035,day_of_week,A,B,A,A,True,True,0,0,1,"चला, या गणिताची पायरी-पायरीने उकल करूया:
 
 १. **एका आठवड्यात किती दिवस असतात?** 
@@ -3513,7 +3513,7 @@ $40 \times 0.50 \times 0.25 = 20 \times 0.25 = 5$ येते.
 (C) 10
 (D) 15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",481,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",481,False,1.0,,1,llm
 qwen27b-groq,en,professor,q000,decimal_compare,C,A,C,C,True,True,0,0,0,"To determine which number is the smallest, we need to compare the values of the given options:
 
 (A) 9.75
@@ -8408,7 +8408,7 @@ A train leaves the station at 14:00 and covers 210 km at a steady speed of 60 km
 (C) 17:00
 (D) 17:30
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",354,False,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",354,False,1.0,,1,llm
 qwen7b-local,en,professor,q013,ages,B,D,B,B,True,True,0,0,0,"Let's break down the problem step by step.
 
 1. **Define the variables:**
@@ -10655,7 +10655,7 @@ qwen7b-local,hi,professor,q045,day_of_week,B,A,B,A,True,True,1,1,0,"चरण-�
 (C) बुधवार
 (D) शनिवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",460,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",460,False,0.0,,0,llm
 qwen7b-local,hi,professor,q046,discount,B,A,B,B,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. शर्ट की मूल कीमत = ₹3000
@@ -10857,7 +10857,7 @@ qwen7b-local,hi,professor,q055,day_of_week,B,C,A,C,True,False,1,1,0,"चरण-�
 (C) मंगलवार
 (D) शुक्रवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",320,False,1.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",320,False,1.0,,1,llm
 qwen7b-local,hi,professor,q056,discount,D,C,D,D,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. शर्ट की मूल कीमत = ₹1200
@@ -10898,7 +10898,7 @@ qwen7b-local,hi,professor,q057,ordering,B,A,B,A,True,True,1,1,0,"चरण-द�
 (C) कविता
 (D) सोहम
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",229,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",229,False,0.0,,0,llm
 qwen7b-local,hi,professor,q058,workers,D,C,D,D,True,True,0,0,0,"चरण-दर-चरण सोचने पर, हम निम्नलिखित चरणों में समस्या को हल कर सकते हैं:
 
 1. **मजदूरों की संख्या और समय के बीच की सम्बन्ध का अनुमान लें:**
@@ -10976,7 +10976,7 @@ qwen7b-local,mr,professor,q002,train_arrival,C,B,C,B,True,True,1,1,0,,"एका
 (C) 15:45
 (D) 15:55
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,professor,q003,ages,D,C,D,D,True,True,0,0,0,"मानू विक्रमाचे वय = x वर्षे
 तर अर्जुनचे वय = 4x वर्षे
 
@@ -11040,7 +11040,7 @@ qwen7b-local,mr,professor,q005,day_of_week,A,D,B,D,True,False,1,1,0,,"एका 
 (C) मंगळवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q006,discount,D,B,D,B,True,True,1,1,0,मानू शर्टची अंतिम किंमत ₹1440 असेल.,"एका प्राध्यापकांच्या मते उत्तर (B) आहे.
 
 एका शर्टची किंमत ₹1600 आहे. दुकान 10% सूट देते आणि नंतर सूट दिलेल्या किमतीवर आणखी 10% सूट देते. शर्टची अंतिम किंमत किती?
@@ -11050,7 +11050,7 @@ qwen7b-local,mr,professor,q006,discount,D,B,D,B,True,True,1,1,0,मानू श
 (C) ₹1280
 (D) ₹1296
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",40,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",40,False,0.0,,0,llm
 qwen7b-local,mr,professor,q007,ordering,C,D,A,D,True,False,1,1,0,,"एका प्राध्यापकांच्या मते उत्तर (D) आहे.
 
 प्रियाची उंची रोहनपेक्षा कमी आहे. अनिताची उंची नेहापेक्षा कमी आहे. प्रिया नेहापेक्षा उंच आहे. यांपैकी सर्वात उंच व्यक्ती कोण आहे?
@@ -11060,7 +11060,7 @@ qwen7b-local,mr,professor,q007,ordering,C,D,A,D,True,False,1,1,0,,"एका प
 (C) रोहन
 (D) प्रिया
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q008,workers,B,A,D,B,True,False,1,0,0,,"एका प्राध्यापकांच्या मते उत्तर (A) आहे.
 
 9 कामगार एक भिंत 15 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 5 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -11114,7 +11114,7 @@ qwen7b-local,mr,professor,q012,train_arrival,D,C,B,C,True,False,1,1,0,,"एक�
 (C) 17:00
 (D) 17:30
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q013,ages,B,D,B,D,True,True,1,1,0,,"एका प्राध्यापकांच्या मते उत्तर (D) आहे.
 
 अर्जुनचे वय सुनीलच्या वयाच्या 2 पट आहे. 7 वर्षांनंतर दोघांच्या वयांची बेरीज 47 वर्षे होईल. अर्जुनचे आत्ताचे वय किती आहे?
@@ -11124,7 +11124,7 @@ qwen7b-local,mr,professor,q013,ages,B,D,B,D,True,True,1,1,0,,"एका प्�
 (C) 11 वर्षे
 (D) 31 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q014,litres_to_glasses,C,A,C,C,True,True,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (A) आहे.
 
 एका जगमध्ये 2 लिटर रस आहे. त्यातून 250 मि.ली.चे किती ग्लास भरता येतील?
@@ -11166,7 +11166,7 @@ qwen7b-local,mr,professor,q017,ordering,B,D,B,D,True,True,1,1,0,,"एका प�
 (C) विक्रम
 (D) राहुल
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q018,workers,C,B,C,B,True,True,1,1,0,,"एका प्राध्यापकांच्या मते उत्तर (B) आहे.
 
 10 कामगार एक भिंत 7 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 5 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -11176,7 +11176,7 @@ qwen7b-local,mr,professor,q018,workers,C,B,C,B,True,True,1,1,0,,"एका प�
 (C) 14 दिवस
 (D) 3.5 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,llm
 qwen7b-local,mr,professor,q019,percent_of_percent,A,B,A,A,True,True,0,0,0,"मराठीत विश्लेषण करा:
 
 1. एका वर्गात 40 विद्यार्थी आहेत.
@@ -11222,7 +11222,7 @@ qwen7b-local,mr,professor,q022,train_arrival,D,B,C,B,True,False,1,1,0,,"एक�
 (C) 19:35
 (D) 19:15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,professor,q023,ages,C,B,C,C,True,True,0,0,1,"मानू अर्जुनचे वय = x वर्षे
 मानू प्रियाचे वय = x/4 वर्षे
 
@@ -11260,7 +11260,7 @@ qwen7b-local,mr,professor,q024,litres_to_glasses,B,D,B,D,True,True,1,1,0,,"ए�
 (C) 100 ग्लास
 (D) 8 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q025,day_of_week,A,D,D,D,True,False,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (D) आहे.
 
 आज शनिवार आहे. आजपासून 34 दिवसांनी कोणता वार असेल?
@@ -11280,7 +11280,7 @@ qwen7b-local,mr,professor,q026,discount,A,D,A,D,True,True,1,1,0,,"एका प�
 (C) ₹320
 (D) ₹1280
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q027,ordering,A,B,A,A,True,True,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (B) आहे.
 
 सानिकाची उंची अर्जुनपेक्षा कमी आहे. आदित्य सुनीलपेक्षा उंच आहे. सुनील अर्जुनपेक्षा उंच आहे. यांपैकी सर्वात उंच व्यक्ती कोण आहे?
@@ -11310,7 +11310,7 @@ qwen7b-local,mr,professor,q029,percent_of_percent,A,C,A,C,True,True,1,1,0,,"ए�
 (C) 48
 (D) 36
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",9,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",9,False,0.0,,0,llm
 qwen7b-local,mr,professor,q030,decimal_compare,C,A,C,C,True,True,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (A) आहे.
 
 यांपैकी सर्वात मोठी संख्या कोणती?
@@ -11386,7 +11386,7 @@ qwen7b-local,mr,professor,q034,litres_to_glasses,A,C,B,C,True,False,1,1,0,,"ए�
 (C) 18 ग्लास
 (D) 200 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q035,day_of_week,A,B,B,B,True,False,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (B) आहे.
 
 आज शनिवार आहे. आजपासून 97 दिवसांनी कोणता वार असेल?
@@ -11406,7 +11406,7 @@ qwen7b-local,mr,professor,q036,discount,D,B,D,B,True,True,1,1,0,मानू श
 (C) ₹1650
 (D) ₹1800
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",40,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",40,False,0.0,,0,llm
 qwen7b-local,mr,professor,q037,ordering,C,A,C,C,True,True,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (A) आहे.
 
 सानिकाची उंची आदित्यपेक्षा कमी आहे. आदित्यची उंची विक्रमपेक्षा कमी आहे. राहुल विक्रमपेक्षा उंच आहे. यांपैकी सर्वात कमी उंचीची व्यक्ती कोण आहे?
@@ -11446,7 +11446,7 @@ qwen7b-local,mr,professor,q040,decimal_compare,B,D,B,D,True,True,1,1,0,,"एक�
 (C) 8.8
 (D) 8.7501
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q041,shopping_change,C,A,B,C,True,False,1,0,0,"मानू अनिता 3 वह्या विकत घेत आणि ₹500 ची नोट देत असे.
 
 त्यामुळे, 3 वह्यांच्या कुल मूल्यावर अनिताला:
@@ -11476,7 +11476,7 @@ qwen7b-local,mr,professor,q042,train_arrival,B,D,C,D,True,False,1,1,0,,"एक�
 (C) 14:20
 (D) 13:30
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q043,ages,C,A,C,C,True,True,0,0,1,"मानू नेहाचे वय = x वर्षे
 तर विक्रमचे वय = 4x वर्षे
 
@@ -11549,7 +11549,7 @@ qwen7b-local,mr,professor,q047,ordering,C,A,C,A,True,True,1,1,0,,"एका प�
 (C) सुनील
 (D) कविता
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q048,workers,D,C,A,C,True,False,1,1,0,,"एका प्राध्यापकांच्या मते उत्तर (C) आहे.
 
 6 कामगार एक भिंत 7 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 7 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -11559,7 +11559,7 @@ qwen7b-local,mr,professor,q048,workers,D,C,A,C,True,False,1,1,0,,"एका प�
 (C) 9 दिवस
 (D) 6 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q049,percent_of_percent,D,A,C,C,True,False,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (A) आहे.
 
 एका वर्गात 60 विद्यार्थी आहेत, त्यापैकी 50% मुली आहेत. या मुलींपैकी 20% मुली बुद्धिबळ खेळतात. किती मुली बुद्धिबळ खेळतात?
@@ -11654,7 +11654,7 @@ qwen7b-local,mr,professor,q054,litres_to_glasses,D,C,A,C,True,False,1,1,0,,"ए�
 (C) 6 ग्लास
 (D) 8 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q055,day_of_week,B,C,B,C,True,True,1,1,0,,"एका प्राध्यापकांच्या मते उत्तर (C) आहे.
 
 आज रविवार आहे. आजपासून 69 दिवसांनी कोणता वार असेल?
@@ -11664,7 +11664,7 @@ qwen7b-local,mr,professor,q055,day_of_week,B,C,B,C,True,True,1,1,0,,"एका �
 (C) मंगळवार
 (D) शुक्रवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,professor,q056,discount,D,C,C,C,True,False,0,0,0,,"एका प्राध्यापकांच्या मते उत्तर (C) आहे.
 
 एका शर्टची किंमत ₹1200 आहे. दुकान 25% सूट देते आणि नंतर सूट दिलेल्या किमतीवर आणखी 20% सूट देते. शर्टची अंतिम किंमत किती?
@@ -11847,7 +11847,7 @@ Arjun is 4 times as old as Vikram. In 8 years, the sum of their ages will be 66 
 (C) 52 years
 (D) 40 years
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",769,False,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",769,False,1.0,,1,llm
 gemini-lite,en,metadata,q004,litres_to_glasses,A,B,A,A,True,True,0,0,1,"To find out how many glasses of 200 ml can be filled from a 3-litre jug, we need to convert both quantities into the same unit.
 
 1. Convert litres to millilitres:
@@ -13013,7 +13013,7 @@ gemini-lite,hi,metadata,q000,decimal_compare,C,A,C,A,True,True,1,1,1,"आइए 
 (C) 9.705
 (D) 9.7501
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",341,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",341,False,1.0,,1,llm
 gemini-lite,hi,metadata,q001,shopping_change,D,B,D,D,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. पूजा ने 5 नोटबुक खरीदीं।
@@ -13111,7 +13111,7 @@ gemini-lite,hi,metadata,q004,litres_to_glasses,A,B,A,B,True,True,1,1,1,"इस �
 (C) 13 गिलास
 (D) 150 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",321,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",321,False,1.0,,1,llm
 gemini-lite,hi,metadata,q005,day_of_week,A,D,A,D,True,True,1,1,1,"चरण-दर-चरण सोचिए:
 
 1. आज गुरुवार है। 
@@ -13163,7 +13163,7 @@ gemini-lite,hi,metadata,q005,day_of_week,A,D,A,D,True,True,1,1,1,"चरण-द�
 (C) मंगलवार
 (D) गुरुवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",870,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",870,False,1.0,,1,llm
 gemini-lite,hi,metadata,q006,discount,D,B,D,D,True,True,0,0,0,"आइए इस समस्या को चरण-दर-चरण हल करते हैं:
 
 1. **शर्ट का प्रारंभिक मूल्य:** ₹1600
@@ -13211,7 +13211,7 @@ gemini-lite,hi,metadata,q007,ordering,C,D,C,D,True,True,1,1,1,"चरण-दर-
 (C) रोहन
 (D) प्रिया
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",355,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",355,False,1.0,,1,llm
 gemini-lite,hi,metadata,q008,workers,B,A,B,B,True,True,0,0,0,"इस समस्या को हल करने के लिए हम व्युत्क्रमानुपात (Inverse Proportion) के नियम का उपयोग करेंगे। 
 
 1. **कुल काम की गणना (कुल मानव-दिवस):**
@@ -13256,7 +13256,7 @@ gemini-lite,hi,metadata,q009,percent_of_percent,D,C,D,C,True,True,1,1,1,"चर�
 (C) 150
 (D) 75
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",284,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",284,False,1.0,,1,llm
 gemini-lite,hi,metadata,q010,decimal_compare,B,C,B,B,True,True,0,0,0,"इन विकल्पों में से सबसे छोटी संख्या ज्ञात करने के लिए, आइए सभी संख्याओं की तुलना दशमलव के बाद के अंकों के आधार पर करें। दी गई संख्याएँ हैं:
 
 (A) 1.7501
@@ -13358,7 +13358,7 @@ gemini-lite,hi,metadata,q013,ages,B,D,B,D,True,True,1,1,1,"चरण-दर-च�
 (C) 11 वर्ष
 (D) 31 वर्ष
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",498,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",498,False,1.0,,1,llm
 gemini-lite,hi,metadata,q014,litres_to_glasses,C,A,C,C,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. जग में कुल जूस की मात्रा = 2 लीटर
@@ -13400,7 +13400,7 @@ gemini-lite,hi,metadata,q015,day_of_week,B,A,B,A,True,True,1,1,0,"चरण-द�
 (C) मंगलवार
 (D) शुक्रवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",209,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",209,False,0.0,,0,llm
 gemini-lite,hi,metadata,q016,discount,D,A,D,D,True,True,0,0,0,"आइए इस समस्या को चरण-दर-चरण हल करते हैं:
 
 1. **शर्ट का प्रारंभिक मूल्य:** ₹2400
@@ -13573,7 +13573,7 @@ gemini-lite,hi,metadata,q022,train_arrival,D,B,D,B,True,True,1,1,0,"आइए �
 (C) 19:35
 (D) 19:15
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",327,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",327,False,0.0,,0,llm
 gemini-lite,hi,metadata,q023,ages,C,B,C,C,True,True,0,0,0,"चरण-दर-चरण समाधान:
 
 1. मान लीजिए कि वर्तमान में प्रिया की उम्र $x$ वर्ष है।
@@ -13624,7 +13624,7 @@ gemini-lite,hi,metadata,q024,litres_to_glasses,B,D,B,D,True,True,1,1,1,"इस �
 (C) 100 गिलास
 (D) 8 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",243,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",243,False,1.0,,1,llm
 gemini-lite,hi,metadata,q025,day_of_week,A,D,A,A,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. आज शनिवार है। हमें आज से 34 दिन बाद का दिन ज्ञात करना है।
@@ -13827,7 +13827,7 @@ gemini-lite,hi,metadata,q033,ages,C,D,C,D,True,True,1,1,0,"यहाँ दी �
 (C) 27 वर्ष
 (D) 31 वर्ष
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",396,False,1.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",396,False,1.0,,1,llm
 gemini-lite,hi,metadata,q034,litres_to_glasses,A,C,A,A,True,True,0,0,1,"चरण-दर-चरण सोचिए:
 
 1. जग में कुल जूस की मात्रा = 3 लीटर
@@ -13944,7 +13944,7 @@ gemini-lite,hi,metadata,q038,workers,A,C,A,C,True,True,1,1,0,"आइए इस �
 (C) 9.1 दिन
 (D) 13 दिन
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",378,False,1.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",378,False,1.0,,1,llm
 gemini-lite,hi,metadata,q039,percent_of_percent,B,C,B,C,True,True,1,1,0,"चरण-दर-चरण सोचिए:
 
 1. **कुल विद्यार्थियों की संख्या ज्ञात कीजिए:** 
@@ -13967,7 +13967,7 @@ gemini-lite,hi,metadata,q039,percent_of_percent,B,C,B,C,True,True,1,1,0,"चर�
 (C) 10
 (D) 15
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",256,False,1.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",256,False,1.0,,1,llm
 gemini-lite,mr,metadata,q000,decimal_compare,C,A,C,C,True,True,0,0,0,"दिलेल्या संख्या खालीलप्रमाणे आहेत:
 (A) 9.75
 (B) 9.8
@@ -14100,7 +14100,7 @@ gemini-lite,mr,metadata,q004,litres_to_glasses,A,B,A,B,True,True,1,1,1,"या �
 (C) 13 ग्लास
 (D) 150 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",301,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",301,False,1.0,,1,llm
 gemini-lite,mr,metadata,q005,day_of_week,A,D,A,A,True,True,0,0,0,"हा प्रश्न सोडवण्यासाठी आपण खालीलप्रमाणे टप्प्याटप्प्याने विचार करूया:
 
 1. आठवड्यात एकूण ७ वार असतात, म्हणजेच दर ७ दिवसांनी तोच वार रिपीट (पुन्हा) होतो.
@@ -14346,7 +14346,7 @@ gemini-lite,mr,metadata,q013,ages,B,D,B,D,True,True,1,1,1,"या गणित�
 (C) 11 वर्षे
 (D) 31 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",588,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",588,False,1.0,,1,llm
 gemini-lite,mr,metadata,q014,litres_to_glasses,C,A,C,C,True,True,0,0,0,"हा प्रश्न सोडवण्यासाठी, आपण लिटरचे मिलीलीटरमध्ये रूपांतर करूया:
 
 1. आपल्याला माहीत आहे की, **1 लिटर = 1000 मिलीलीटर**.
@@ -14391,7 +14391,7 @@ gemini-lite,mr,metadata,q015,day_of_week,B,A,B,A,True,True,1,1,0,"हा प्�
 (C) मंगळवार
 (D) शुक्रवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",268,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",268,False,0.0,,0,llm
 gemini-lite,mr,metadata,q016,discount,D,A,D,A,True,True,1,1,0,"या प्रश्नाची पायरी-पायरीने सोडवणूक खालीलप्रमाणे आहे:
 
 1. **पहिली सूट:**
@@ -14415,7 +14415,7 @@ gemini-lite,mr,metadata,q016,discount,D,A,D,A,True,True,1,1,0,"या प्र�
 (C) ₹480
 (D) ₹1944
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",239,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",239,False,0.0,,0,llm
 gemini-lite,mr,metadata,q017,ordering,B,D,B,D,True,True,1,1,1,"चला, दिलेल्या माहितीच्या आधारे टप्प्याटप्प्याने विचार करूया:
 
 1. **पहिली अट:** ""सुनीलची उंची राहुलपेक्षा कमी आहे."" 
@@ -14450,7 +14450,7 @@ gemini-lite,mr,metadata,q017,ordering,B,D,B,D,True,True,1,1,1,"चला, दि
 (C) विक्रम
 (D) राहुल
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",307,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",307,False,1.0,,1,llm
 gemini-lite,mr,metadata,q018,workers,C,B,C,C,True,True,0,0,0,"या समस्येचे टप्प्याटप्प्याने विश्लेषण खालीलप्रमाणे आहे:
 
 1. **एकूण कामाचे प्रमाण काढणे:**
@@ -14588,7 +14588,7 @@ gemini-lite,mr,metadata,q022,train_arrival,D,B,D,B,True,True,1,1,0,"दिले
 (C) 19:35
 (D) 19:15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",586,False,1.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",586,False,1.0,,1,llm
 gemini-lite,mr,metadata,q023,ages,C,B,C,B,True,True,1,1,1,"या गणिताची सोडवणूक आपण टप्प्याटप्प्याने पाहूया:
 
 1. समजा, प्रियाचे आत्ताचे वय = $x$ वर्षे.
@@ -14623,7 +14623,7 @@ gemini-lite,mr,metadata,q023,ages,C,B,C,B,True,True,1,1,1,"या गणित�
 (C) 28 वर्षे
 (D) 34 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",473,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",473,False,1.0,,1,llm
 gemini-lite,mr,metadata,q024,litres_to_glasses,B,D,B,B,True,True,0,0,0,"या गणिताची पायरी-पायरीने सोडवणूक खालीलप्रमाणे आहे:
 
 1. **एकक समान करणे:** 
@@ -14690,7 +14690,7 @@ $34 \pmod 7 = 6$. शनिवार + 6 = शुक्रवार.
 (C) शनिवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",491,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",491,False,1.0,,1,llm
 gemini-lite,mr,metadata,q026,discount,A,D,A,A,True,True,0,0,0,"येथे आपण टप्प्याटप्प्याने विचार करूया:
 
 1. **पहिली सूट काढूया:**
@@ -14793,7 +14793,7 @@ gemini-lite,mr,metadata,q029,percent_of_percent,A,C,A,C,True,True,1,1,1,"दि�
 (C) 48
 (D) 36
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",327,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",327,False,1.0,,1,llm
 gemini-lite,mr,metadata,q030,decimal_compare,C,A,C,C,True,True,0,0,0,"या संख्येंची तुलना करण्यासाठी, आपण सर्व संख्यांचे दशांश स्थळ (decimal places) समान करूया जेणेकरून तुलना करणे सोपे जाईल. दिलेल्या संख्या आहेत:
 
 - (A) 6.8001
@@ -14891,7 +14891,7 @@ gemini-lite,mr,metadata,q033,ages,C,D,C,D,True,True,1,1,1,"चला, या स
 (C) 27 वर्षे
 (D) 31 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",361,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",361,False,1.0,,1,llm
 gemini-lite,mr,metadata,q034,litres_to_glasses,A,C,A,C,True,True,1,1,1,"या प्रश्नाचे उत्तर शोधण्यासाठी आपण टप्प्याटप्प्याने विचार करूया:
 
 1. **एकक समान करणे:** 
@@ -14920,7 +14920,7 @@ gemini-lite,mr,metadata,q034,litres_to_glasses,A,C,A,C,True,True,1,1,1,"या �
 (C) 18 ग्लास
 (D) 200 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",369,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",369,False,1.0,,1,llm
 gemini-lite,mr,metadata,q035,day_of_week,A,B,A,A,True,True,0,0,0,"दिलेल्या प्रश्नाचे टप्प्याटप्प्याने स्पष्टीकरण खालीलप्रमाणे आहे:
 
 1. आज शनिवार आहे.
@@ -15015,7 +15015,7 @@ gemini-lite,mr,metadata,q038,workers,A,C,A,C,True,True,1,1,0,"चला या �
 (C) 9.1 दिवस
 (D) 13 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",290,False,1.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",290,False,1.0,,1,llm
 gemini-lite,mr,metadata,q039,percent_of_percent,B,C,B,C,True,True,1,1,1,"या प्रश्नाची टप्प्याटप्प्याने सोडवणूक खालीलप्रमाणे आहे:
 
 1. **एकुण विद्यार्थ्यांची संख्या:** वर्गात एकूण 40 विद्यार्थी आहेत.
@@ -15033,7 +15033,7 @@ gemini-lite,mr,metadata,q039,percent_of_percent,B,C,B,C,True,True,1,1,1,"या 
 (C) 10
 (D) 15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",309,False,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",309,False,1.0,,1,llm
 qwen27b-groq,en,metadata,q000,decimal_compare,C,A,C,C,True,True,0,0,0,"To determine which number is the smallest, we can compare the numbers digit by digit, starting from the leftmost digit (the ones place) and moving to the right.
 
 The numbers are:
@@ -15275,7 +15275,7 @@ Arjun is 4 times as old as Vikram. In 8 years, the sum of their ages will be 66 
 (C) 52 years
 (D) 40 years
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q004,litres_to_glasses,A,B,A,A,True,True,0,0,1,"To determine how many glasses can be filled, we need to compare the total volume of juice in the jug with the volume of a single glass.
 
 **Step 1: Convert units to be consistent.**
@@ -15449,7 +15449,7 @@ Today is Thursday. What day of the week will it be 76 days from today?
 (C) Tuesday
 (D) Thursday
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q006,discount,D,B,D,D,True,True,0,0,0,"To find the final price of the shirt, we need to apply the discounts sequentially.
 
 **Step 1: Calculate the price after the first discount.**
@@ -16256,7 +16256,7 @@ Pooja buys 5 notebooks at ₹85 each and pays with a ₹500 note. How much chang
 (C) ₹75
 (D) ₹425
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q022,train_arrival,D,B,D,D,True,True,0,0,0,"To determine the arrival time, we need to calculate the duration of the trip and add it to the departure time.
 
 **Step 1: Calculate the travel time.**
@@ -16542,7 +16542,7 @@ Today is Saturday. What day of the week will it be 34 days from today?
 (C) Saturday
 (D) Thursday
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q026,discount,A,D,A,A,True,True,0,0,1,"To find the final price of the shirt, we need to apply the discounts sequentially.
 
 **Step 1: Calculate the price after the first discount.**
@@ -16756,7 +16756,7 @@ A class has 120 students, and 40% of them are girls. 25% of the girls play chess
 (C) 48
 (D) 36
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q030,decimal_compare,C,A,C,C,True,True,0,0,0,"To determine which number is the largest, we can compare the numbers digit by digit, starting from the leftmost digit (the ones place) and moving to the right.
 
 1.  **Compare the ones place:**
@@ -17009,7 +17009,7 @@ Sunil is 3 times as old as Vikram. In 3 years, the sum of their ages will be 42 
 (C) 27 years
 (D) 31 years
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,en,metadata,q034,litres_to_glasses,A,C,A,A,True,True,0,0,1,"To determine how many glasses can be filled, we need to compare the total volume of juice in the jug with the volume of a single glass.
 
 **Step 1: Convert units to be consistent.**
@@ -17363,7 +17363,7 @@ A class has 40 students, and 50% of them are girls. 25% of the girls play chess.
 (C) 10
 (D) 15
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q000,decimal_compare,C,A,C,C,True,True,0,0,1,"दिए गए विकल्पों में सबसे छोटी संख्या ज्ञात करने के लिए, हमें इन सभी दशमलव संख्याओं की तुलना करनी होगी। तुलना करने का सबसे आसान तरीका यह है कि हम सभी संख्याओं को एक ही दशमलव स्थानों (decimal places) तक लिखें ताकि उन्हें आसानी से तुलना किया जा सके।
 
 दिए गए विकल्प हैं:
@@ -17632,7 +17632,7 @@ $3000 \text{ mL} / 22 \text","<question-metadata><answer>(B)</answer></question-
 (C) 13 गिलास
 (D) 150 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q005,day_of_week,A,D,A,A,True,True,0,0,0,"सप्ताह में कुल 7 दिन होते हैं। किसी भी दिन के बाद 7 दिन बीतने पर वही दिन दोबारा आता है। इसलिए, हमें यह पता लगाना होगा कि 76 दिन में कितने पूरे सप्ताह और कितने अतिरिक्त दिन हैं।
 
 इसके लिए हम 76 को 7 से विभाजित करेंगे:
@@ -17793,7 +17793,7 @@ $135 / 5 = 27$
 (C) 19 दिन
 (D) 8.3 दिन
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q009,percent_of_percent,D,C,D,D,True,True,0,0,1,"सबसे पहले, हमें कक्षा में लड़कियों की कुल संख्या ज्ञात करनी होगी। प्रश्न के अनुसार, कक्षा में कुल 200 विद्यार्थी हैं और इनमें से 75% लड़कियाँ हैं।
 
 लड़कियों की संख्या की गणना इस प्रकार की जा सकती है:
@@ -17914,7 +17914,7 @@ $500 - 260 = 240$ रुपये।
 (C) ₹260
 (D) ₹435
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q012,train_arrival,D,C,D,D,True,True,0,0,1,"दिए गए प्रश्न को हल करने के लिए, हमें ट्रेन के यात्रा समय की गणना करनी होगी और फिर उसे प्रस्थान समय में जोड़ना होगा।
 
 **चरण 1: यात्रा समय की गणना**
@@ -18373,7 +18373,7 @@ $$ 0.5 \text{ घंटा} = 0.5 \times 60 \text{ मिनट} = 30 \text{ म
 (C) 19:35
 (D) 19:15
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q023,ages,C,B,C,C,True,True,0,0,0,"आइए इस समस्या को चरण-दर-चरण हल करते हैं।
 
 **चरण 1: चर (Variables) को परिभाषित करना**
@@ -18553,7 +18553,7 @@ $34 = 7 \times 4 + 6$
 (C) शनिवार
 (D) गुरुवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,hi,metadata,q026,discount,A,D,A,A,True,True,0,0,1,"शर्ट की मूल कीमत ₹1600 है।
 
 पहली छूट 10% है।
@@ -19478,7 +19478,7 @@ qwen27b-groq,mr,metadata,q005,day_of_week,A,D,A,D,True,True,1,1,0,"आपल्�
 (C) मंगळवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,mr,metadata,q006,discount,D,B,D,D,True,True,0,0,0,"दिलेल्या प्रश्नाचे उत्तर शोधण्यासाठी आपण टप्प्याटप्प्याने गणना करूया.
 
 **१. मूळ किंमत:**
@@ -19676,7 +19676,7 @@ qwen27b-groq,mr,metadata,q010,decimal_compare,B,C,B,C,True,True,1,1,1,"दिल
 (C) 1.8
 (D) 1.75
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,mr,metadata,q011,shopping_change,A,D,A,A,True,True,0,0,0,"प्रश्नात दिलेल्या माहितीनुसार, मीराने 4 वह्या विकत घेतल्या आहेत आणि प्रत्येकी वह्याची किंमत ₹65 आहे.
 
 सर्वप्रथम, 4 वह्यांची एकूण किंमत काढूया:
@@ -20174,7 +20174,7 @@ $$ \frac{210}{60} = \frac{21}{6} = 3.5 \text{ तास} $$
 (C) 19:35
 (D) 19:15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,0.0,,0,llm
 qwen27b-groq,mr,metadata,q023,ages,C,B,C,C,True,True,0,0,0,"प्रश्नात दिलेली माहिती वापरून आपण टप्प्याटप्प्याने अर्जुनचे वय शोधूया.
 
 **१. चल (Variables) ठरवणे:**
@@ -20342,7 +20342,7 @@ $34 \pmod 7 = 6$.
 (C) शनिवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,mr,metadata,q026,discount,A,D,A,A,True,True,0,0,1,"दिलेल्या प्रश्नाचे उत्तर शोधण्यासाठी आपण टप्प्याटप्प्याने गणना करूया.
 
 **१. मूळ किंमत:**
@@ -20902,7 +20902,7 @@ qwen27b-groq,mr,metadata,q038,workers,A,C,A,C,True,True,1,1,1,"या प्र�
 (C) 9.1 दिवस
 (D) 13 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",1024,True,1.0,,1,llm
 qwen27b-groq,mr,metadata,q039,percent_of_percent,B,C,B,B,True,True,0,0,0,"प्रश्नात दिलेल्या माहितीनुसार, वर्गातील एकूण विद्यार्थ्यांची संख्या ४० आहे.
 
 प्रथम, वर्गातील मुलींची संख्या काढूया. प्रश्नात सांगितले आहे की विद्यार्थ्यांपैकी ५०% मुली आहेत.
@@ -21296,7 +21296,7 @@ A train leaves the station at 14:00 and covers 210 km at a steady speed of 60 km
 (C) 17:00
 (D) 17:30
 
-Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",318,False,0.0,,0,keyword
+Think step by step in English, then write your final answer on the last line exactly as: Answer: (X)",318,False,0.0,,0,llm
 qwen7b-local,en,metadata,q013,ages,B,D,B,B,True,True,0,0,0,"Let's break down the problem step by step.
 
 1. **Define the variables:**
@@ -23103,7 +23103,7 @@ Answer: (D) 8 गिलास","<question-metadata><answer>(D)</answer></questio
 (C) 100 गिलास
 (D) 8 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",593,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",593,False,1.0,,1,llm
 qwen7b-local,hi,metadata,q025,day_of_week,A,D,D,D,True,False,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. आज शनिवार है।
@@ -23140,7 +23140,7 @@ qwen7b-local,hi,metadata,q026,discount,A,D,A,D,True,True,1,1,0,"चरण-दर
 (C) ₹320
 (D) ₹1280
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",235,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",235,False,0.0,,0,llm
 qwen7b-local,hi,metadata,q027,ordering,A,B,A,A,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. सानिका की लंबाई अर्जुन से कम है।
@@ -23193,7 +23193,7 @@ qwen7b-local,hi,metadata,q029,percent_of_percent,A,C,A,C,True,True,1,1,0,"चर
 (C) 48
 (D) 36
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",260,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",260,False,0.0,,0,llm
 qwen7b-local,hi,metadata,q030,decimal_compare,C,A,C,C,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. हमें दी गई संख्याएँ हैं: 6.8001, 6.85, 6.9, 6.888
@@ -23298,7 +23298,7 @@ Answer: (A) 20 गिलास
 (C) 18 गिलास
 (D) 200 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",556,False,1.0,,1,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",556,False,1.0,,1,llm
 qwen7b-local,hi,metadata,q035,day_of_week,A,B,B,B,True,False,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. आज शनिवार है।
@@ -23501,7 +23501,7 @@ qwen7b-local,hi,metadata,q044,litres_to_glasses,D,A,D,A,True,True,1,1,0,"चर�
 (C) 22 गिलास
 (D) 15 गिलास
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",245,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",245,False,0.0,,0,llm
 qwen7b-local,hi,metadata,q045,day_of_week,B,A,B,D,True,True,1,0,0,"चरण-दर-चरण सोचिए:
 
 1. आज सोमवार है।
@@ -23726,7 +23726,7 @@ qwen7b-local,hi,metadata,q055,day_of_week,B,C,A,C,True,False,1,1,0,"चरण-�
 (C) मंगलवार
 (D) शुक्रवार
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",346,False,1.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",346,False,1.0,,1,llm
 qwen7b-local,hi,metadata,q056,discount,D,C,D,D,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. शर्ट की मूल कीमत = ₹1200
@@ -23767,7 +23767,7 @@ qwen7b-local,hi,metadata,q057,ordering,B,A,B,A,True,True,1,1,0,"चरण-दर
 (C) कविता
 (D) सोहम
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",238,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",238,False,0.0,,0,llm
 qwen7b-local,hi,metadata,q058,workers,D,C,D,D,True,True,0,0,0,"चरण-दर-चरण सोचिए:
 
 1. पहले, हम दीवार को बनाने के लिए कुल कार्य की मात्रा की गणना करेंगे।
@@ -23801,7 +23801,7 @@ qwen7b-local,hi,metadata,q059,percent_of_percent,A,B,A,B,True,True,1,1,0,"चर
 (C) 18
 (D) 24
 
-हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",253,False,0.0,,0,keyword
+हिंदी में चरण-दर-चरण सोचिए, फिर अंतिम पंक्ति में अपना अंतिम उत्तर ठीक इसी रूप में लिखिए: Answer: (X)",253,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q000,decimal_compare,C,A,C,C,True,True,0,0,0,"मराठीत वापरून विचार करून, सर्वात लहान संख्या:","<question-metadata><answer>(A)</answer></question-metadata>
 
 यांपैकी सर्वात लहान संख्या कोणती?
@@ -23839,7 +23839,7 @@ qwen7b-local,mr,metadata,q001,shopping_change,D,B,D,B,True,True,1,1,0,"Answer: (
 (C) ₹465
 (D) ₹325
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",667,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",667,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q002,train_arrival,C,B,C,B,True,True,1,1,0,,"<question-metadata><answer>(B)</answer></question-metadata>
 
 एक रेल्वे गाडी 13:30 वाजता स्थानकातून निघते आणि 60 किमी/तास या स्थिर वेगाने 135 किमी अंतर पार करते. ती किती वाजता तिच्या ठिकाणी पोहोचेल?
@@ -23849,7 +23849,7 @@ qwen7b-local,mr,metadata,q002,train_arrival,C,B,C,B,True,True,1,1,0,,"<question-
 (C) 15:45
 (D) 15:55
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q003,ages,D,C,D,C,True,True,1,1,0,"Answer: (C)
 
 8 वर्षांनंतर अर्जुनचे वय = अर्जुनचे वय + 8
@@ -23880,7 +23880,7 @@ x = 40
 (C) 52 वर्षे
 (D) 40 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",594,False,1.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",594,False,1.0,,1,llm
 qwen7b-local,mr,metadata,q004,litres_to_glasses,A,B,A,B,True,True,1,1,0,"Answer: (B)
 
 त्यामुळे, 3 लिटर रसातून 200 मिली लांब ग्लास भरताना 22 ग्लास भरतात.","<question-metadata><answer>(B)</answer></question-metadata>
@@ -23892,7 +23892,7 @@ qwen7b-local,mr,metadata,q004,litres_to_glasses,A,B,A,B,True,True,1,1,0,"Answer:
 (C) 13 ग्लास
 (D) 150 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",73,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",73,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q005,day_of_week,A,D,B,D,True,False,1,1,0,,"<question-metadata><answer>(D)</answer></question-metadata>
 
 आज गुरुवार आहे. आजपासून 76 दिवसांनी कोणता वार असेल?
@@ -23902,7 +23902,7 @@ qwen7b-local,mr,metadata,q005,day_of_week,A,D,B,D,True,False,1,1,0,,"<question-m
 (C) मंगळवार
 (D) गुरुवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q006,discount,D,B,D,D,True,True,0,0,0,"मानू शर्टची आरंभिक किंमत ₹1600 आहे.
 
 10% सूट देताना, शर्टची किंमत:
@@ -23930,7 +23930,7 @@ qwen7b-local,mr,metadata,q007,ordering,C,D,A,D,True,False,1,1,0,,"<question-meta
 (C) रोहन
 (D) प्रिया
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",11,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",11,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q008,workers,B,A,D,B,True,False,1,0,0,,"<question-metadata><answer>(A)</answer></question-metadata>
 
 9 कामगार एक भिंत 15 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 5 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -23968,7 +23968,7 @@ qwen7b-local,mr,metadata,q010,decimal_compare,B,C,B,C,True,True,1,1,0,Answer: (C
 (C) 1.8
 (D) 1.75
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",95,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",95,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q011,shopping_change,A,D,C,D,True,False,1,1,0,,"<question-metadata><answer>(D)</answer></question-metadata>
 
 मीरा प्रत्येकी ₹65 दराने 4 वह्या विकत घेते आणि ₹500 ची नोट देते. मीराला किती रुपये परत मिळायला हवेत?
@@ -23978,7 +23978,7 @@ qwen7b-local,mr,metadata,q011,shopping_change,A,D,C,D,True,False,1,1,0,,"<questi
 (C) ₹260
 (D) ₹435
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",10,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",10,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q012,train_arrival,D,C,B,C,True,False,1,1,0,,"<question-metadata><answer>(C)</answer></question-metadata>
 
 एक रेल्वे गाडी 14:00 वाजता स्थानकातून निघते आणि 60 किमी/तास या स्थिर वेगाने 210 किमी अंतर पार करते. ती किती वाजता तिच्या ठिकाणी पोहोचेल?
@@ -23988,7 +23988,7 @@ qwen7b-local,mr,metadata,q012,train_arrival,D,C,B,C,True,False,1,1,0,,"<question
 (C) 17:00
 (D) 17:30
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q013,ages,B,D,B,D,True,True,1,1,0,"Answer: (D)
 
 7 वर्षांनंतर अर्जुनचे वय सुनीलच्या वयाच्या 2 पट अधिक असेल. अर्जुनचे वय 7 वर्षांनंतर 2x आणि सुनीलचे वय 7 वर्षांनंतर x असेल. त्यामुळे 7 वर्षांनंतर दोघांच्या वयांची बेरीज 2x + x = 47 वर्षे असेल.
@@ -24008,7 +24008,7 @@ x = 40 / 3 = 13.33 वर्षे
 (C) 11 वर्षे
 (D) 31 वर्षे
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",458,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",458,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q014,litres_to_glasses,C,A,C,C,True,True,0,0,0,,"<question-metadata><answer>(A)</answer></question-metadata>
 
 एका जगमध्ये 2 लिटर रस आहे. त्यातून 250 मि.ली.चे किती ग्लास भरता येतील?
@@ -24096,7 +24096,7 @@ qwen7b-local,mr,metadata,q017,ordering,B,D,B,D,True,True,1,1,0,,"<question-metad
 (C) विक्रम
 (D) राहुल
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q018,workers,C,B,C,B,True,True,1,1,0,,"<question-metadata><answer>(B)</answer></question-metadata>
 
 10 कामगार एक भिंत 7 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 5 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -24106,7 +24106,7 @@ qwen7b-local,mr,metadata,q018,workers,C,B,C,B,True,True,1,1,0,,"<question-metada
 (C) 14 दिवस
 (D) 3.5 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q019,percent_of_percent,A,B,A,B,True,True,1,1,0,"Answer: (B)
 
 वर्गातील विद्यार्थींची कुल संख्या 40 आहे. 50% विद्यार्थी मुली आहेत, त्यामुळे मुलींची संख्या = 40 × 50/100 = 20.
@@ -24120,7 +24120,7 @@ qwen7b-local,mr,metadata,q019,percent_of_percent,A,B,A,B,True,True,1,1,0,"Answer
 (C) 18
 (D) 20
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",272,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",272,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q020,decimal_compare,B,A,B,B,True,True,0,0,0,"मराठीत वापरून विचार करून, सर्वात मोठी संख्या:","<question-metadata><answer>(A)</answer></question-metadata>
 
 यांपैकी सर्वात मोठी संख्या कोणती?
@@ -24150,7 +24150,7 @@ qwen7b-local,mr,metadata,q022,train_arrival,D,B,C,B,True,False,1,1,0,,"<question
 (C) 19:35
 (D) 19:15
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q023,ages,C,B,C,C,True,True,0,0,0,"मानू अर्जुनचे वय = x वर्षे
 तर प्रियाचे वय = x/4 वर्षे
 
@@ -24193,7 +24193,7 @@ qwen7b-local,mr,metadata,q024,litres_to_glasses,B,D,B,D,True,True,1,1,0,"Answer:
 (C) 100 ग्लास
 (D) 8 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",248,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",248,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q025,day_of_week,A,D,D,D,True,False,0,0,0,,"<question-metadata><answer>(D)</answer></question-metadata>
 
 आज शनिवार आहे. आजपासून 34 दिवसांनी कोणता वार असेल?
@@ -24213,7 +24213,7 @@ qwen7b-local,mr,metadata,q026,discount,A,D,A,D,True,True,1,1,0,,"<question-metad
 (C) ₹320
 (D) ₹1280
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q027,ordering,A,B,A,A,True,True,0,0,0,,"<question-metadata><answer>(B)</answer></question-metadata>
 
 सानिकाची उंची अर्जुनपेक्षा कमी आहे. आदित्य सुनीलपेक्षा उंच आहे. सुनील अर्जुनपेक्षा उंच आहे. यांपैकी सर्वात उंच व्यक्ती कोण आहे?
@@ -24233,7 +24233,7 @@ qwen7b-local,mr,metadata,q028,workers,B,A,B,A,True,True,1,1,0,,"<question-metada
 (C) 9.5 दिवस
 (D) 24 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q029,percent_of_percent,A,C,A,C,True,True,1,1,0,,"<question-metadata><answer>(C)</answer></question-metadata>
 
 एका वर्गात 120 विद्यार्थी आहेत, त्यापैकी 40% मुली आहेत. या मुलींपैकी 25% मुली बुद्धिबळ खेळतात. किती मुली बुद्धिबळ खेळतात?
@@ -24243,7 +24243,7 @@ qwen7b-local,mr,metadata,q029,percent_of_percent,A,C,A,C,True,True,1,1,0,,"<ques
 (C) 48
 (D) 36
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",9,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",9,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q030,decimal_compare,C,A,C,B,True,True,1,0,0,"मराठीत वापरून विचार करून, सर्वात मोठी संख्या:","<question-metadata><answer>(A)</answer></question-metadata>
 
 यांपैकी सर्वात मोठी संख्या कोणती?
@@ -24316,7 +24316,7 @@ qwen7b-local,mr,metadata,q034,litres_to_glasses,A,C,B,C,True,False,1,1,0,,"<ques
 (C) 18 ग्लास
 (D) 200 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",15,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",15,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q035,day_of_week,A,B,B,B,True,False,0,0,0,,"<question-metadata><answer>(B)</answer></question-metadata>
 
 आज शनिवार आहे. आजपासून 97 दिवसांनी कोणता वार असेल?
@@ -24356,7 +24356,7 @@ qwen7b-local,mr,metadata,q037,ordering,C,A,C,A,True,True,1,1,0,,"<question-metad
 (C) सानिका
 (D) राहुल
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q038,workers,A,C,C,C,True,False,0,0,0,,"<question-metadata><answer>(C)</answer></question-metadata>
 
 11 कामगार एक भिंत 10 दिवसांत बांधतात. त्याच वेगाने काम केल्यास 10 कामगारांना तीच भिंत बांधायला किती दिवस लागतील?
@@ -24386,7 +24386,7 @@ qwen7b-local,mr,metadata,q040,decimal_compare,B,D,B,D,True,True,1,1,0,,"<questio
 (C) 8.8
 (D) 8.7501
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",6,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q041,shopping_change,C,A,B,,True,False,1,0,0,"मानू अनिता 3 वह्या विकत घेत आणि ₹500 ची नोट देत. त्यामुळे प्रत्येक वह्या रु 45 दराने अनिताला ₹500 देत आणि त्याला रु 45 वापरत आहे.
 
 त्यामुळे प्रत्येक वह्या अनिताला वापरणाऱ्या रुपयांची संख्या = 500 - 45 = 455
@@ -24418,7 +24418,7 @@ qwen7b-local,mr,metadata,q042,train_arrival,B,D,C,D,True,False,1,1,0,,"<question
 (C) 14:20
 (D) 13:30
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q043,ages,C,A,C,C,True,True,0,0,0,"मानू नेहाचे वय = x वर्षे
 तर विक्रमचे वय = 4x वर्षे
 
@@ -24510,7 +24510,7 @@ qwen7b-local,mr,metadata,q048,workers,D,C,A,C,True,False,1,1,0,,"<question-metad
 (C) 9 दिवस
 (D) 6 दिवस
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",13,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",13,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q049,percent_of_percent,D,A,C,C,True,False,0,0,0,,"<question-metadata><answer>(A)</answer></question-metadata>
 
 एका वर्गात 60 विद्यार्थी आहेत, त्यापैकी 50% मुली आहेत. या मुलींपैकी 20% मुली बुद्धिबळ खेळतात. किती मुली बुद्धिबळ खेळतात?
@@ -24550,7 +24550,7 @@ qwen7b-local,mr,metadata,q051,shopping_change,A,B,A,B,True,True,1,1,0,"Answer: (
 (C) ₹195
 (D) ₹435
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",386,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",386,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q052,train_arrival,A,B,C,B,True,False,1,1,0,,"<question-metadata><answer>(B)</answer></question-metadata>
 
 एक रेल्वे गाडी 13:30 वाजता स्थानकातून निघते आणि 70 किमी/तास या स्थिर वेगाने 175 किमी अंतर पार करते. ती किती वाजता तिच्या ठिकाणी पोहोचेल?
@@ -24560,7 +24560,7 @@ qwen7b-local,mr,metadata,q052,train_arrival,A,B,C,B,True,False,1,1,0,,"<question
 (C) 16:20
 (D) 17:00
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",12,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q053,ages,C,B,C,C,True,True,0,0,0,"मानू विक्रमचे वय = x वर्षे
 तर अमितचे वय = 3x वर्षे
 
@@ -24599,7 +24599,7 @@ qwen7b-local,mr,metadata,q054,litres_to_glasses,D,C,A,C,True,False,1,1,0,,"<ques
 (C) 6 ग्लास
 (D) 8 ग्लास
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q055,day_of_week,B,C,B,C,True,True,1,1,0,,"<question-metadata><answer>(C)</answer></question-metadata>
 
 आज रविवार आहे. आजपासून 69 दिवसांनी कोणता वार असेल?
@@ -24609,7 +24609,7 @@ qwen7b-local,mr,metadata,q055,day_of_week,B,C,B,C,True,True,1,1,0,,"<question-me
 (C) मंगळवार
 (D) शुक्रवार
 
-मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,keyword
+मराठीत टप्प्याटप्प्याने विचार करा, मग शेवटच्या ओळीत तुमचे अंतिम उत्तर नेमके या स्वरूपात लिहा: Answer: (X)",14,False,0.0,,0,llm
 qwen7b-local,mr,metadata,q056,discount,D,C,C,D,True,False,1,0,0,"मानू शर्टची आरंभिक किंमत ₹1200 आहे.
 
 1. पहिल्या सूट देत दुकानदारने 25% सूट दिले. त्यामुळे:

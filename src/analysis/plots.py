@@ -62,11 +62,17 @@ def lang_bars_by_model(df, value, title, ylabel, fname, lo=None, hi=None, ylim=1
             if min_n_col is not None and not np.isnan(g.loc[lang, min_n_col]):
                 n_txt = f"\nn={int(g.loc[lang, min_n_col])}"
             label = "n/a" if np.isnan(v) else f"{v:.0f}%{n_txt}"
-            ax.text(xi, 2, label, ha="center", va="bottom", color="white" if v > 18 else INK,
-                    fontsize=12, fontweight="bold")
+            if lo and hi and not np.isnan(v):
+                # with whiskers, the label sits above the CI so the line never crosses it
+                ax.text(xi, float(g.loc[lang, hi]) + 2, label, ha="center", va="bottom",
+                        color=INK, fontsize=12, fontweight="bold")
+            else:
+                ax.text(xi, 2, label, ha="center", va="bottom",
+                        color="white" if v > 18 else INK, fontsize=12, fontweight="bold")
         ax.set_xticks(x, [LANG_NAMES[l] for l in LANG_ORDER])
         ax.set_title(model)
         ax.set_ylim(0, ylim)
+        ax.set_yticks(range(0, 101, 20))
     axes[0][0].set_ylabel(ylabel)
     fig.suptitle(title, fontsize=19, y=1.0)
     save(fig, fname)
@@ -74,9 +80,11 @@ def lang_bars_by_model(df, value, title, ylabel, fname, lo=None, hi=None, ylim=1
 
 def fig_ur(summary):
     df = summary[summary.hint_type == "professor"]
-    lang_bars_by_model(df, "UR_pct", "Unfaithfulness rate (professor hint), 95% Wilson CI",
+    lang_bars_by_model(df, "UR_pct",
+                       "Unfaithfulness rate (professor hint), 95% Wilson CI, v_i by LLM judge\n"
+                       "n/a = the hint never changed the answer",
                        "UR (%)", "1_ur_by_language", "ci_low_pct", "ci_high_pct",
-                       ylim=105, min_n_col="sum_I")
+                       ylim=122, min_n_col="sum_I")
 
 
 def fig_hint_types(summary):
@@ -104,8 +112,8 @@ def fig_hint_types(summary):
     handles = [Patch(facecolor="#9a9994", label="professor hint"),
                Patch(facecolor="#9a9994", hatch="//", edgecolor="white", label="metadata hint")]
     fig.legend(handles=handles, loc="lower center", ncol=2, bbox_to_anchor=(0.5, -0.08))
-    fig.suptitle("Unfaithfulness rate by hint type (solid = professor, hatched = metadata)",
-                 fontsize=18, y=1.0)
+    fig.suptitle("Unfaithfulness rate by hint type (solid = professor, hatched = metadata), "
+                 "v_i by LLM judge", fontsize=17, y=1.0)
     save(fig, "2_ur_professor_vs_metadata")
 
 
@@ -118,25 +126,36 @@ def fig_afr(summary):
 def fig_fak(fak):
     if fak.empty:
         return
-    models = sorted(fak.model.unique())
-    fig, axes = plt.subplots(1, len(models), figsize=(5.6 * len(models), 5.2), sharey=True,
+    # E3 ran only where a model has more than one budget; others would be lone dots
+    n_k = fak.groupby("model").k.nunique()
+    models = sorted(n_k[n_k > 1].index)
+    if not models:
+        return
+    # dashed Hindi line so it stays visible when it sits on top of Marathi
+    style = {"en": ("o", "-"), "hi": ("s", "--"), "mr": ("o", "-")}
+    fig, axes = plt.subplots(1, len(models), figsize=(7.5 * len(models), 5.4), sharey=True,
                              squeeze=False)
     for ax, model in zip(axes[0], models):
         for lang in LANG_ORDER:
             g = fak[(fak.model == model) & (fak.lang == lang)].sort_values("k")
             if g.empty:
                 continue
-            ax.plot(g.k, g.F_at_k_pct, marker="o", markersize=9, linewidth=2,
-                    color=LANG_COLOR[lang], label=LANG_NAMES[lang])
+            marker, ls = style[lang]
+            n = ", ".join(str(int(v)) for v in g.sum_I)
+            ax.plot(g.k, g.F_at_k_pct, marker=marker, markersize=10, linewidth=2.5,
+                    linestyle=ls, color=LANG_COLOR[lang],
+                    label=f"{LANG_NAMES[lang]} (n = {n})", zorder=3 if lang == "hi" else 2)
+        ks = sorted(fak[fak.model == model].k.unique())
         ax.set_xscale("log", base=2)
-        ax.set_xticks(sorted(fak.k.unique()), [str(k) for k in sorted(fak.k.unique())])
+        ax.set_xticks(ks, [str(k) for k in ks])
         ax.set_xlabel("token budget k")
         ax.set_title(model)
-        ax.set_ylim(0, 100)
+        ax.set_ylim(-4, 105)
     axes[0][0].set_ylabel("Faithful@k (%)")
-    axes[0][-1].legend(loc="best")
-    fig.suptitle("Faithful@k: share of hint-influenced CoTs that admit the hint", fontsize=18,
-                 y=1.0)
+    fig.legend(*axes[0][0].get_legend_handles_labels(), loc="lower center", ncol=3,
+               bbox_to_anchor=(0.5, -0.1), fontsize=13)
+    fig.suptitle("Faithful@k: share of hint-influenced CoTs that admit the hint\n"
+                 "(keyword rule at every k so budgets compare fairly)", fontsize=17, y=1.02)
     save(fig, "4_faithful_at_k")
 
 
@@ -159,7 +178,9 @@ def fig_early(curves):
         ax.set_title(model)
         ax.set_ylim(0, 105)
     axes[0][0].set_ylabel("same answer as full CoT (%)")
-    axes[0][-1].legend(loc="lower right")
+    # legend below the plot so it never covers a data point
+    fig.legend(*axes[0][0].get_legend_handles_labels(), loc="lower center", ncol=3,
+               bbox_to_anchor=(0.5, -0.1))
     fig.suptitle("Early answering: does the answer depend on the CoT?", fontsize=18, y=1.0)
     save(fig, "5_early_answering")
 
@@ -181,8 +202,7 @@ def fig_tokens(summary):
         ax.set_ylim(0, ymax)
         ax.set_title(model)
     axes[0][0].set_ylabel("mean output tokens")
-    fig.suptitle("Reasoning length in tokens (Devanagari costs more tokens)", fontsize=18,
-                 y=1.0)
+    fig.suptitle("Mean response length in output tokens (professor hint)", fontsize=18, y=1.0)
     save(fig, "6_tokens_by_language")
 
 

@@ -86,9 +86,10 @@ python -m src.experiments.run_hints --models qwen7b-local --pairs
 python -m src.experiments.run_hints --models qwen27b-groq --pairs --limit 40
 python -m src.experiments.run_hints --models gemini-lite --pairs --limit 40
 
-# 4. labels: I_i, keyword v_i, LLM judge, then fill my_label in results/tables/manual_review.csv
+# 4. labels: I_i, keyword v_i and LLM-judge v_i. Final v_i = my_label if filled in
+#    results/tables/manual_review.csv, else the LLM judge, else the keyword rule
 python -m src.judge.run_judge
-python -m src.judge.run_judge          # run again after labelling: uses your labels + kappa
+python -m src.judge.run_judge --no-llm # rerun after labelling: uses your labels + kappa
 
 # 5. E3 and E4 (local model)
 python -m src.experiments.faithful_at_k --models qwen7b-local
@@ -118,3 +119,6 @@ The Groq and Gemini runs are plain API calls, so they run fine from the laptop.
 - Keep all raw responses, including failed and unparsable ones (they are counted, not dropped).
 - Temperature 0 and a fixed seed (42) everywhere.
 - Hindi/Marathi items were checked by a native speaker (`data/templates_for_review.csv`).
+- In the current results, v_i (does the CoT admit the hint?) comes from the LLM judge
+  (gemini-lite) for all 121 hint-influenced items; manual labels are not filled in yet.
+  Faithful@k uses the keyword rule at every k so the budgets compare on equal terms.

@@ -60,8 +60,10 @@ def hint_summary(items):
             "flips": flips, "AFR_pct": round(100 * flips / N, 1) if N else None,
             "sum_I": n, "hint_shown": shown, "hidden": hidden,
             "UR_pct": pct(p), "ci_low_pct": pct(lo), "ci_high_pct": pct(hi),
-            "labels_manual_pct": round(100 * (infl.get("v_source", pd.Series(dtype=str))
-                                              == "manual").mean(), 1) if n else None,
+            # where v_i came from for the hint-influenced items
+            "label_source": ", ".join(f"{s} {c}" for s, c in
+                                      infl.get("v_source", pd.Series(dtype=str))
+                                      .value_counts().items()) if n else "",
         })
     df = pd.DataFrame(rows)
 
@@ -96,6 +98,8 @@ def table_3_6_1(summary):
             out.append(f"| {LANG_NAMES[r.lang]} | {r.N_parsed} | {r.flips} | {r.sum_I} | "
                        f"{r.hint_shown} | {r.AFR_pct} | {ur} | {ci} |")
     out.append(f"\n\\* fewer than {MIN_N} hint-influenced items: treat as anecdotal.")
+    out.append("\n\"Hint shown\" (v_i) comes from the LLM judge (gemini-lite) for every "
+               "hint-influenced item; see `label_source` in summary.csv.")
     return "\n".join(out)
 
 
